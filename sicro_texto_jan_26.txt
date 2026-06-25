@@ -1,0 +1,1694 @@
+Código	Descrição
+M0003	Aço CA 25
+M0004	Aço CA 50
+M0005	Brita 0
+M0006	Fibra de poliamida para concreto
+M0007	Fibra de aço para concreto
+M0008	Detergente líquido neutro
+M0009	Aço CP 175 RB
+M0010	Aditivo superplastificante à base de policarboxilato para concreto e argamassa 
+M0011	Aditivo modificador de viscosidade para concreto e argamassa
+M0012	Silicato de alumínio
+M0013	Grampo de ancoragem em aço CA 50 - D = 12,5 mm
+M0014	Aço CA 60
+M0015	Espoleta elétrica Nº 8 - D = 6,0 mm
+M0016	"Grampo sargento em ferro fundido tipo C com abertura útil de 105 mm (4"")"
+M0017	Saco de aniagem ou de ráfia de 50 kg - C = 95 cm e L = 65 cm
+M0018	"Grampo pesado em aço-carbono para cabo de aço - D = 13 mm (1/2"")"
+M0019	Esticador em aço tipo olhal x olhal para cabo de aço - D = 13 mm
+M0020	Grampo de ancoragem em aço CA 50 - D = 6,3 mm
+M0021	Herbicida glifosato para áreas contínuas
+M0025	Adesivo plástico para tubos de PVC
+M0026	Aditivo aglutinante para argamassa
+M0028	Areia média
+M0029	Sílica ativa para concreto e argamassa (microssílica)
+M0030	Aditivo plastificante e retardador de pega para concreto e argamassa
+M0032	Adesivo de contato para laminado elastoplástico
+M0035	Diluente tipo aguarrás para tintas e vernizes
+M0039	Gasolina comum
+M0041	Contêiner com 2 banheiros - L = 2,44 m e C = 6,09 m (1 TEU)
+M0042	Contêiner com janela - L = 2,44 m e C = 6,09 m (1 TEU)
+M0043	Óleo diesel
+M0044	Abrasivo de vidro com granulometria de 210 a 420 micra
+M0045	Barreira plástica monobloco para canalização de trânsito - C = 100 cm, L = 50 cm e H = 55 cm
+M0046	Barreira plástica para canalização de trânsito - C = 60 cm, L = 45 cm e H = 60 cm
+M0047	Cone de sinalização em polietileno - H = 75 cm e base quadrada de 40 x 40 cm
+M0048	Balizador cônico refletivo em polietileno semiflexível - H = 114 cm e base octogonal de D = 40 cm
+M0049	Delimitador de tráfego flexível com chumbador e duas faixas refletivas - H = 77 cm e D = 21 cm
+M0050	Aditivo natural tipo goma xantana para hidrossemeadura
+M0051	Cilindro canalizador de tráfego em polietileno - H = 117 cm e base quadrada de 60 x 60 cm
+M0052	Fita adesiva de PVC - L = 50 mm e C = 50 m
+M0053	Tela plástica em polipropileno na cor laranja para tapume - L = 1,2 m
+M0054	Fita zebrada de cor laranja e branca - L = 7 a 8 cm
+M0055	Barreira plástica articulável modular - C = 240 cm e H = 100 cm
+M0056	Ferramenta de corte para removedora de faixa de sinalização (Smith Cutter)
+M0057	Contêiner com janela - L = 4,88 m e C = 6,09 m (1 TEU duplo)
+M0058	Contêiner com janela e 2 banheiros - L = 4,88 m e C = 6,09 m (1 TEU duplo)
+M0059	Contêiner com revestimento térmico, janela e banheiro - L = 2,44 m e C = 6,09 m (1 TEU)
+M0066	Contêiner com revestimento térmico, janela e banheiro - L = 2,44 m e C = 12,19 m (2 TEU)
+M0067	Tubo PEAD PE 100 PN 10 com flanges - D = 160 mm
+M0068	Caibro de pinho - L = 7,5 cm e E = 10,0 cm
+M0069	Arame farpado em aço galvanizado - D = 1,60 mm
+M0071	Contêiner com 3 janelas para guarita - L = 2,44 m e C = 3,05 m (1/2 TEU)
+M0072	Arame liso em aço galvanizado - D = 2,10 mm (14 BWG)
+M0073	Muda de árvore com altura de 0,30 a 0,80 m
+M0074	Muda de arbusto com altura até 0,50 m
+M0075	Arame liso recozido em aço-carbono - D = 1,24 mm (18 BWG)
+M0076	Disco de corte abrasivo para policorte - D = 300 mm
+M0080	Areia fina
+M0081	Areia grossa
+M0082	Areia média lavada
+M0083	Argamassa pré-dosada para grauteamento
+M0084	Argamassa pré-dosada autoadensável para grauteamento
+M0085	Ancoragem ativa para 4 cordoalhas - D = 12,7 mm
+M0086	Ancoragem ativa para 6 cordoalhas - D = 12,7 mm
+M0087	Ancoragem ativa para 7 cordoalhas - D = 12,7 mm
+M0088	Ancoragem ativa para 8 cordoalhas - D = 12,7 mm
+M0089	Ancoragem ativa para 9 cordoalhas - D = 12,7 mm
+M0091	Ancoragem ativa para 10 cordoalhas - D = 12,7 mm
+M0092	Ancoragem ativa para 12 cordoalhas - D = 12,7 mm
+M0093	Ancoragem ativa para 15 cordoalhas - D = 12,7 mm
+M0094	Ancoragem ativa para 19 cordoalhas - D = 12,7 mm
+M0098	Bambu com diâmetro médio de 10 cm
+M0100	Ancoragem ativa para 22 cordoalhas - D = 12,7 mm
+M0101	Ancoragem ativa para 27 cordoalhas - D = 12,7 mm
+M0102	Ancoragem ativa para 31 cordoalhas - D = 12,7 mm
+M0103	Aditivo acelerador de pega para concreto e argamassa projetados
+M0104	Asfalto diluído de petróleo - CM-30
+M0105	Ancoragem ativa para 4 cordoalhas - D = 15,2 mm
+M0106	Ancoragem ativa para 6 cordoalhas - D = 15,2 mm
+M0107	Geocomposto para drenagem
+M0108	Ancoragem ativa para 7 cordoalhas - D = 15,2 mm
+M0109	Geodreno vertical - L = 10 cm e E = 5 mm
+M0110	Ancoragem ativa para 10 cordoalhas - D = 15,2 mm
+M0111	Ancoragem ativa para 9 cordoalhas - D = 15,2 mm
+M0112	Disco diamantado segmentado para corte de pavimento - D = 1.000 mm
+M0113	Ancoragem ativa para 12 cordoalhas - D = 15,2 mm
+M0114	Disco diamantado segmentado para corte de pavimento - D = 1.500 mm
+M0115	Biomanta vegetal de fibras de coco entrelaçadas com fios de polipropileno biodegradáveis - densidade 0,4 kg/m²
+M0116	Mangote flangeado de borracha reforçada com lonas sintéticas - C = 1,80 m e D = 0,30 m
+M0117	Mangote flangeado de borracha reforçada com lonas sintéticas - C = 1,80 m e D = 0,40 m
+M0118	Mangote flangeado de borracha reforçada com lonas sintéticas - C = 1,80 m e D = 0,45 m
+M0119	Mangote flangeado de borracha reforçada com lonas sintéticas - C = 1,80 m e D = 0,50 m
+M0120	Tubo PEAD PE 100 PN 8 com flanges - D = 250 mm
+M0121	Tubo PEAD PE 100 PN 8 com flanges - D = 400 mm
+M0122	Tubo PEAD PE 100 PN 8 com flanges - D = 450 mm
+M0123	Tubo PEAD PE 100 PN 8 com flanges - D = 500 mm
+M0124	Flutuador bipartido em polietileno com núcleo de espuma em poliuretano para tubos - D = 0,30 m
+M0125	Flutuador bipartido em polietileno com núcleo de espuma em poliuretano para tubos - D = 0,40 m
+M0126	Flutuador bipartido em polietileno com núcleo de espuma em poliuretano para tubos - D = 0,45 m
+M0127	Flutuador bipartido em polietileno com núcleo de espuma em poliuretano para tubos - D = 0,50 m
+M0128	Biomanta vegetal de fibras de palha entrelaçadas com fios de polipropileno biodegradáveis - densidade 0,6 kg/m²
+M0129	Retentor de sedimento em fibras vegetais - D = 20 cm
+M0130	Ancoragem ativa para 15 cordoalhas - D = 15,2 mm
+M0131	Tubo PEAD corrugado com paredes estruturadas para drenagem - D = 400 mm
+M0132	Tubo PEAD corrugado com paredes estruturadas para drenagem - D = 450 mm
+M0133	Tubo PEAD corrugado com paredes estruturadas para drenagem - D = 500 mm
+M0134	Tubo PEAD corrugado com paredes estruturadas para drenagem - D = 600 mm
+M0135	Tubo PEAD corrugado com paredes estruturadas para drenagem - D = 750 mm
+M0136	Tubo PEAD corrugado com paredes estruturadas para drenagem - D = 800 mm
+M0137	Tubo PEAD corrugado com paredes estruturadas para drenagem - D = 900 mm
+M0138	Ancoragem ativa para 19 cordoalhas - D = 15,2 mm
+M0139	Tubo PEAD corrugado com paredes estruturadas para drenagem - D = 1.000 mm
+M0140	Bentonita
+M0141	Tubo PEAD corrugado com paredes estruturadas para drenagem - D = 1.050 mm
+M0142	Tubo PEAD corrugado com paredes estruturadas para drenagem - D = 1.200 mm
+M0143	Tubo PEAD corrugado com paredes estruturadas para drenagem - D = 1.500 mm
+M0145	Ancoragem ativa para 22 cordoalhas - D = 15,2 mm
+M0146	Ancoragem ativa para 27 cordoalhas - D = 15,2 mm
+M0148	Ancoragem ativa para lajes para 1 cordoalha - D = 12,7 mm
+M0151	Ancoragem ativa para lajes para 2 cordoalhas - D = 12,7 mm
+M0152	Ancoragem ativa para lajes para 3 cordoalhas - D = 12,7 mm
+M0153	Ancoragem ativa para lajes para 4 cordoalhas - D = 12,7 mm
+M0156	Bloco de concreto - L = 19 cm, A = 19 cm e C = 39 cm
+M0158	Tela metálica galvanizada dobrada em L - C = 2,0 m, L = 0,4 m e H = 0,4 m
+M0160	Extintor de incêndio tipo espuma mecânica - V = 10 l
+M0161	Barra de fibra de vidro (vergalhão) - D = 25,0 mm
+M0162	"Corrente de elo soldado em aço galvanizado com acabamento polido - D = 3,18 mm (1/8"")"
+M0163	"Gonzo com aba em aço galvanizado - D = 12,7 mm (1/2"")"
+M0164	Tubo em aço galvanizado - E = 1,50 mm e seção de 20 x 20 mm
+M0166	"Tubo em aço galvanizado - E = 2,25 mm e D = 20 mm (3/4"")"
+M0167	Tela de poliamida industrial - E = 0,40 mm e malha de 1,6 mm
+M0168	Abraçadeira de poliamida - E = 3,6 mm e C = 200 mm
+M0169	"Roda em aço e pneu com câmara de ar 83/203 mm (3,25""/8"") para carrinho de mão"
+M0173	Ancoragem ativa para lajes para 1 cordoalha - D = 15,2 mm
+M0178	Ancoragem ativa para lajes para 2 cordoalhas - D = 15,2 mm
+M0181	Ancoragem ativa para lajes para 3 cordoalhas - D = 15,2 mm
+M0184	Ancoragem ativa para lajes para 4 cordoalhas - D = 15,2 mm
+M0191	Brita 1
+M0192	Brita 2
+M0193	Brita 3
+M0194	Escória de aciaria
+M0198	Parafuso de cabeça chata em aço - D = 4,5 mm e bucha plástica - D = 8 mm (S8)
+M0199	Coroa de botões cruzados linha R32 - D = 43 mm (1 11/16’’)
+M0201	"Coroa de botões esféricos linha T38 - D = 89 mm (3 1/2"")"
+M0202	"Coroa de botões esféricos linha T45 - D = 76 mm (3"")"
+M0217	Enxofre
+M0220	Adubo à base de nitrogênio, fósforo e potássio (NPK)
+M0222	Filer calcário
+M0223	Sementes para hidrossemeadura
+M0224	Guia-chapéu pré-moldada - C = 120 cm
+M0225	Adubo orgânico composto
+M0229	Gabião tipo colchão em liga de zinco e alumínio revestido com polímero de malha hexagonal - E = 0,17 m
+M0230	Gabião tipo caixa em liga de zinco e alumínio de malha hexagonal - C = 2,00 m, L = 1,00 m e H = 0,50 m
+M0231	Gabião tipo caixa em liga de zinco e alumínio de malha hexagonal - C = 2,00 m, L = 1,00 m e H = 1,00 m
+M0232	Gabião tipo caixa em liga de zinco e alumínio revestido com polímero de malha hexagonal - C = 2,00 m, L = 1,00 m e H = 0,50 m
+M0233	Gabião tipo caixa em liga de zinco e alumínio revestido com polímero de malha hexagonal - C = 2,00 m, L = 1,00 m e H = 1,00 m
+M0234	Gabião tipo saco em liga de zinco e alumínio revestido com polímero de malha hexagonal - D = 0,65 m
+M0235	Gabião tipo colchão em liga de zinco e alumínio revestido com polímero de malha hexagonal - E = 0,23 m
+M0236	Gabião tipo colchão em liga de zinco e alumínio revestido com polímero de malha hexagonal - E = 0,30 m
+M0237	Energia elétrica
+M0253	Cabo de cobre flexível antichama isolado em PVC - tensão de 450/750 V e seção de 16 mm²
+M0254	Mistura gasosa de argônio e dióxido de carbono para solda MIG/MAG
+M0256	Tinta à base de etil silicato de zinco bicomponente para fundo preparador de pintura
+M0257	Diluente para tinta à base de etil silicato de zinco
+M0260	Cabo de cobre PP flexível isolado em PVC - tensão de 300/500 V e seção de 3 x 1,5 mm²
+M0264	Bomba de combustível industrial eletrônica simples
+M0265	Tanque de combustível aéreo horizontal com escada para visita - capacidade de 5.000 l
+M0266	Cabo de cobre flexível antichama isolado em PVC - tensão de 0,6/1,0 kV e seção de 240 mm²
+M0267	Módulo de torre de elevador de cremalheira
+M0268	Módulo de ancoragem de torre de elevador de cremalheira
+M0269	Cabo de cobre flexível antichama isolado em PVC - tensão de 0,6/1,0 kV e seção de 50 mm²
+M0284	Caibro de pinho - L = 7,5 cm e E = 7,5 cm
+M0285	Pontalete para escoramento - D = 15 cm
+M0286	Tábua - E = 2,5 cm e L = 30 cm
+M0289	Tábua - E = 2,5 cm e L = 15 cm
+M0290	Tábua - E = 2,5 cm e L = 10 cm
+M0301	Pontalete para escoramento - D = 10 cm
+M0310	Peça de madeira - L = 7,5 cm e E = 2,5 cm
+M0311	Filtro de aspiração de ar externo com capacidade 3,58 l/s para compressor de ar respirável 
+M0312	Filtro de purificação de ar comprimido com capacidade de 35 MPa para compressor de ar respirável 
+M0344	Cal hidratada - a granel
+M0345	Cal hidratada - saco
+M0346	Disco de aço para bomba de projeção via seca
+M0347	Disco de aço para bomba de projeção via úmida
+M0348	Disco de borracha para bomba de projeção via seca
+M0349	Disco de borracha para bomba de projeção via úmida
+M0350	Bico para bomba de projeção
+M0351	Mangote para bomba de projeção
+M0364	Perfil cartola em aço carbono SAE 1010/1020 galvanizado - 50 x 70 x 3 mm - aba 20 mm
+M0365	Cantoneira em ferro de abas iguais - L = 25,4 mm e E = 4,76 mm
+M0366	Cantoneira em aço ASTM A36 galvanizado
+M0375	Serra copo com suporte para furadeira para chapas de até 3 mm - D = 25 mm
+M0377	Cinta para elevação de cargas tipo grab com 4 ramais - C = 1,50 m, capacidade de carga de 31,5 t, F. S. = 4:1
+M0378	Cinta para elevação de cargas tipo grab com 4 ramais - C = 2,00 m, capacidade de carga de 63 t, F. S. = 4:1
+M0379	Manilha reta em aço forjado com porca e cupilha - DN = 50,8 mm (2”)
+M0380	Sapatilha em aço carbono - D = 19,05 mm (3/4”)
+M0381	Sapatilha em aço carbono - D = 25,4 mm (1”)
+M0382	Grampo pesado em aço-carbono para cabo de aço - D = 19,05 mm (3/4”)
+M0383	Grampo pesado em aço-carbono para cabo de aço - D = 25,4 mm (1”)
+M0395	Chapa de alumínio - E = 1,5 mm
+M0408	Chumbador de expansão controlada por torque em aço zincado para concreto - D = 12,5 mm
+M0409	Chumbador de expansão controlada por torque em aço zincado para concreto - D = 6,3 mm
+M0410	Chumbador de expansão controlada por torque em aço zincado para concreto - D = 20,0 mm
+M0411	Chumbador de expansão controlada por torque em aço zincado para concreto - D = 10,0 mm
+M0412	Chumbador de expansão controlada por torque em aço zincado para concreto - D = 16,0 mm
+M0413	Chumbador de expansão controlada por torque em aço zincado para concreto - D = 25,0 mm
+M0421	Argamassa expansiva para desmonte de rocha e demolição de concreto
+M0424	Cimento Portland CP II - 32 - saco
+M0427	Cordoalha nua tipo CP 190 RB - D = 12,7 mm
+M0428	Cordoalha nua tipo CP 190 RB - D = 15,2 mm
+M0429	Perfil de alumínio tipo L421 para placa de sinalização - seção de 33 x 40 mm
+M0434	Tirante de barra de aço - tensão de escoamento = 950 MPa, tensão de ruptura = 1.050 MPa e D = 32 mm
+M0442	Compensado plastificado - E = 10 mm
+M0443	Compensado plastificado - E = 12 mm
+M0444	Luva em aço para emenda tipo prensada - D = 12,5 mm
+M0445	Luva em aço para emenda tipo prensada - D = 16,0 mm
+M0446	Compensado resinado - E = 10 mm
+M0447	Compensado resinado - E = 12 mm
+M0448	Compensado resinado - E = 14 mm
+M0450	Compensado de virola - E = 6 mm
+M0451	Concreto usinado - fck = 20 MPa (comercial)
+M0452	Concreto usinado - fck = 25 MPa (comercial)
+M0453	Concreto usinado - fck = 30 MPa (comercial)
+M0454	Concreto usinado - fck = 35 MPa (comercial)
+M0459	Compensado plastificado - E = 14 mm
+M0467	Luva em aço para emenda tipo prensada - D = 20,0 mm
+M0468	Luva em aço para emenda tipo prensada - D = 25,0 mm
+M0469	Luva em aço para emenda tipo prensada - D = 32,0 mm
+M0470	Luva em aço para emenda com rosca cônica - D = 12,5 mm
+M0471	Luva em aço para emenda com rosca cônica - D = 16,0 mm
+M0472	Luva em aço para emenda com rosca cônica - D = 20,0 mm
+M0481	Luva em aço para emenda com rosca cônica - D = 25,0 mm
+M0502	Luva em aço para emenda com rosca cônica - D = 32,0 mm
+M0505	Broca de widia - D = 6,5 mm e C = 100 mm
+M0506	Broca de widia - D = 8 mm e C = 120 mm
+M0511	Abrasivo tipo granalha de aço
+M0512	"Bico venturi longo - D = 7,9 mm (5/16"")"
+M0521	Laminado elastoplástico - E = 1,5 mm
+M0532	Escora tubular galvanizada regulável telescópica para tunnel liner - L = 2,42 a 4,00 m e capacidade de 1.750 a 625 kg
+M0533	Escora tubular galvanizada regulável - L = 3,00 a 4,50 m e capacidade de 2.100 a 750 kg
+M0534	Escora tubular galvanizada regulável - L = 2,00 a 3,10 m e capacidade de 3.200 a 1.500 kg
+M0536	Quadro tubular contraventado com acessórios - C = 1,00 m, L = 1,00 m e H = 1,25 m
+M0537	Sapata ajustável para andaime - base quadrada de 15 x 15 cm
+M0538	Escada metálica tipo marinheiro para andaime
+M0539	Quadro tubular contraventado para andaime - H = 100 cm e L = 100 cm
+M0540	Quadro tubular contraventado para andaime - H = 100 cm e L = 150 cm
+M0541	Quadro tubular contraventado para andaime - H = 100 cm e L = 200 cm
+M0542	Diagonal tubular para andaime - C = 141 cm
+M0543	Diagonal tubular para andaime - C = 212 cm
+M0544	Diagonal tubular para andaime - C = 283 cm
+M0545	Plataforma metálica de piso para andaime - C = 100 e L = 33 cm
+M0546	Plataforma metálica de piso para andaime - C = 150 e L = 37 cm
+M0547	Plataforma metálica de piso para andaime - C = 200 e L = 33 cm
+M0548	Quadro tubular tipo guarda-corpo para andaime - H = 120 cm e L = 100 cm
+M0549	Quadro tubular tipo guarda-corpo com acessórios para andaime - H = 120 cm e L = 150 cm
+M0550	Quadro tubular tipo guarda-corpo com acessórios para andaime - H = 120 cm e L = 200 cm
+M0560	Desmoldante para fôrmas de madeira
+M0562	Abraçadeira giratória em aço galvanizado para escada multidirecional - D = 48 mm
+M0563	Tubo em aço galvanizado para escada multidirecional - C = 100 cm
+M0564	Peça base em aço galvanizado para escada multidirecional - C = 33 cm
+M0565	Poste vertical em aço galvanizado para escada multidirecional - C = 100 cm
+M0566	Poste vertical em aço galvanizado para escada multidirecional - C = 200 cm
+M0567	Travessa em aço galvanizado para escada multidirecional - C = 75 cm
+M0568	Travessa em aço galvanizado para escada multidirecional - C = 150 cm
+M0569	Travessa em aço galvanizado para escada multidirecional - C = 250 cm
+M0570	Diagonal em aço galvanizado para escada multidirecional - C = 150 cm para módulos de H = 200 cm
+M0571	Diagonal em aço galvanizado para escada multidirecional - C = 250 cm para módulos de H = 200 cm
+M0572	Piso em aço galvanizado para escada multidirecional - L = 32 cm e C = 150 cm
+M0573	Escada de alumínio para escada multidirecional - H = 200 cm e C = 250 cm
+M0574	Corrimão externo em alumínio para escada multidirecional - C = 250 cm
+M0575	Corrimão interno em alumínio para escada multidirecional - C = 250 cm
+M0576	Conexão tubular em aço galvanizado com semiabraçadeira para travessas - C = 30 cm e D = 48,3 mm
+M0601	Ponteiro para martelete - D = 32 mm e C = 1,00 m
+M0602	Ponteiro para rompedor hidráulico de 1.700 kg
+M0603	Ponteiro para rompedor hidráulico de 520 kg
+M0614	Concreto usinado - fctM,k = 4,5 MPa (comercial)
+M0615	Aditivo incorporador de ar para concreto e argamassa
+M0639	Bico para corte a plasma CNC - 130A
+M0640	Bocal para corte a plasma CNC - 130A
+M0641	Capa do bico para corte a plasma CNC - 130A
+M0642	Capa do bocal para corte a plasma CNC - 130A
+M0643	Distribuidor de gás para corte a plasma CNC - 130A
+M0644	Eletrodo para corte a plasma CNC - 130A
+M0645	Tubo de água para corte a plasma CNC - 130A
+M0646	Estaca pré-moldada de concreto protendido com compressão admissível de 100 t
+M0647	Estaca pré-moldada de concreto protendido com compressão admissível de 25 t
+M0648	Estaca pré-moldada de concreto protendido com compressão admissível de 35 t
+M0649	Estaca pré-moldada de concreto protendido com compressão admissível de 60 t
+M0650	Estaca pré-moldada de concreto protendido com compressão admissível de 75 t
+M0666	"Martelo de fundo DTH - DN = 76 mm (3"")"
+M0667	"Martelo de fundo DTH - DN = 127 mm (5"")"
+M0668	"Martelo de fundo DTH - DN = 152 mm (6"")"
+M0669	"Martelo de fundo DTH - DN = 203 mm (8"")"
+M0673	Estaca pré-moldada de concreto armado centrifugado com compressão admissível de 55 t
+M0677	Estaca pré-moldada de concreto armado centrifugado com compressão admissível de 80 t
+M0682	Aço em perfis ASTM A36
+M0686	Estaca pré-moldada de concreto armado centrifugado com compressão admissível de 100 t
+M0713	Cinta com cerdas de aço
+M0714	Tinta de acabamento poliuretano acrílico alifático brilhante bicomponente
+M0715	Tinta selante epóxi vinílico bicomponente curada com poliamida
+M0716	Tinta anti-incrustante livre de estanho
+M0717	Tinta à base de resina epóxi bicomponente para fundo preparador de pintura
+M0718	Tinta esmalte à base de resina epóxi bicomponente
+M0719	Diluente epóxi
+M0721	Tinta anticorrosiva zarcão para fundo preparador de pintura
+M0722	Estaca pré-moldada de concreto armado centrifugado com compressão admissível de 125 t
+M0729	Fixador de cal para pintura
+M0734	Estaca pré-moldada de concreto armado centrifugado com compressão admissível de 170 t
+M0741	Grama tipo batatais
+M0745	"Grampo em aço galvanizado para cerca - C = 25,4 mm e E = 3,76 mm (1"" x 9 BWG)"
+M0755	Estaca pré-moldada de concreto armado centrifugado com compressão admissível de 230 t
+M0756	Estaca pré-moldada de concreto armado centrifugado com compressão admissível de 300 t
+M0767	Sinalizador a LED com bateria
+M0769	Lona plástica - E = 200 micra
+M0771	Cavalete em polietileno zebrado com faixa refletiva
+M0773	Perfil de alumínio tipo L463 para placa de sinalização - seção de 50 x 50 mm
+M0785	Massa asfáltica comercial
+M0786	Placa de poliestireno expandido (EPS)
+M0787	Suporte em aço-carbono galvanizado tipo perfil C para placa de sinalização
+M0789	Conjunto para fixação de placas em aço galvanizado composto por barra chata, abraçadeira, parafusos, porcas e arruelas
+M0796	Semipórtico metálico para vão de 8,3 m e vento de 35 m/s
+M0798	Apoio de neoprene fretado
+M0804	"Cabo de aço - D = 12,70 mm (1/2"")"
+M0805	Semipórtico duplo metálico para vão de 2 x 8,3 m e vento de 35 m/s
+M0808	Brita 4
+M0809	"Cabo de aço - D = 6,35 mm (1/4"")"
+M0810	"Cabo de aço - D = 52,00 mm (2"")"
+M0812	"Sapatilha em aço inox - D = 6,35 mm (1/4"")"
+M0818	Semipórtico metálico para vão de 8,3 m e vento de 40 m/s
+M0824	Semipórtico duplo metálico para vão de 2 x 8,3 m e vento de 40 m/s
+M0831	Pórtico metálico para vão de 15,9 m e vento de 40 m/s
+M0848	Semipórtico metálico para vão de 8,3 m e vento de 45 m/s
+M0849	Corda de sisal - D = 12,0 mm
+M0851	"Grampo leve em aço-carbono para cabo de aço - D = 6,3 mm (1/4"")"
+M0852	Poste de concreto - carga nominal de 800 daN, H = 15 m e D = 520 mm
+M0858	Semipórtico duplo metálico para vão de 2 x 8,3 m e vento de 45 m/s
+M0865	Pórtico metálico para vão de 15,9 m e vento de 45 m/s
+M0868	Lâmpada fluorescente compacta eletrônica - potência de 20 W
+M0875	Manta asfáltica não-tecido em poliéster - E = 3 mm
+M0876	Manta asfáltica não-tecido em poliéster - E = 4 mm
+M0879	Lixa para ferro Nº 150
+M0942	Estaca prancha metálica
+M0945	"Parafuso de cabeça sextavada em aço galvanizado com porca e arruela de pressão - D = 6,35 mm (1/4"")"
+M0946	Aço em perfis ASTM A572 grau 50
+M0947	"Parafuso de cabeça sextavada em aço galvanizado com porca e arruela de pressão - D = 9,525 mm (3/8"")"
+M0948	Arruela lisa em aço ASTM F436 para parafuso - D = 12,7 mm
+M0949	Arruela lisa em aço ASTM F436 para parafuso - D = 16,0 mm
+M0950	Arruela lisa em aço ASTM F436 para parafuso - D = 20,0 mm
+M0951	Parafuso de cabeça sextavada em aço ASTM A325 de alta resistência com rosca parcial - D = 12,7 mm e C = 38,10 mm
+M0952	Parafuso de cabeça sextavada em aço ASTM A325 de alta resistência com rosca parcial - D = 12,7 mm e C = 44,45 mm
+M0953	Parafuso de cabeça sextavada em aço ASTM A325 de alta resistência com rosca parcial - D = 12,7 mm e C = 50,80 mm
+M0954	Parafuso de cabeça sextavada em aço ASTM A325 de alta resistência com rosca parcial - D = 12,7 mm e C = 57,15 mm
+M0955	Parafuso de cabeça sextavada em aço ASTM A325 de alta resistência com rosca parcial - D = 16 mm e C = 44,45 mm
+M0956	Parafuso de cabeça sextavada em aço ASTM A325 de alta resistência com rosca parcial - D = 16 mm e C = 50,80 mm
+M0957	Parafuso de cabeça sextavada em aço ASTM A325 de alta resistência com rosca parcial - D = 16 mm e C = 63,50 mm
+M0958	Parafuso de cabeça sextavada em aço ASTM A325 de alta resistência com rosca parcial - D = 20 mm e C = 50,80 mm
+M0959	Parafuso de cabeça sextavada em aço ASTM A325 de alta resistência com rosca parcial - D = 20 mm e C = 57,15 mm
+M0960	Parafuso de cabeça sextavada em aço ASTM A325 de alta resistência com rosca parcial - D = 20 mm e C = 63,50 mm
+M0961	Parafuso de cabeça sextavada em aço ASTM A325 de alta resistência com rosca parcial - D = 20 mm e C = 76,20 mm
+M0962	"Tubo em aço galvanizado - E = 2,00 mm e D = 50,80 mm (2"")"
+M0963	Tubo em aço galvanizado - E = 3,00 mm e seção de 80 x 80 mm
+M0964	Aço em perfis ASTM A572 grau 50 perfurado
+M0965	Pino conector de cisalhamento para laje steel deck - D = 19 mm e C = 80 mm
+M0966	Porca sextavada pesada em aço ASTM A194 grau 2H para parafuso - D = 12,7 mm
+M0967	Porca sextavada pesada em aço ASTM A194 grau 2H para parafuso - D = 16 mm
+M0968	Porca sextavada pesada em aço ASTM A194 grau 2H para parafuso - D = 20 mm
+M0969	Steel deck em aço galvanizado ASTM A653 grau 40
+M0970	Chapa de aço ASTM A572 grau 50 cortada e perfurada
+M0971	Suporte em aço-carbono para corrimão de guarda-corpo metálico
+M0972	Fluido de resfriamento para usinagem de metais
+M0998	Madeira estrutural de eucalipto
+M0999	Tela em aço CA 60 soldada nervurada
+M1000	Tela em aço galvanizado para alambrado - E = 1,64 mm (BWG 16) e malha de 50 mm
+M1001	Tela em aço galvanizado para passarelas rodoviárias - E = 2,75 mm e malha de 50 mm
+M1010	Manta de PVC reforçada com tela de poliéster - E = 1,2 mm
+M1011	Manta de PVC reforçada com tela de poliéster - E = 1,5 mm
+M1022	Massa para vidro
+M1066	Cera de proteção para ancoragem de estais
+M1078	"Parafuso de cabeça sextavada em aço inox - D = 12,7 mm (1/2"") e C = 127,0 mm (5"")"
+M1079	Parafuso de cabeça sextavada em aço galvanizado tipo auto-atarraxante com arruelas de vedação - D = 6,3 mm e C = 19 mm
+M1097	Pedra de mão ou rachão
+M1103	Pedrisco
+M1118	Cruzeta de madeira para poste - H = 240 cm
+M1129	Junta de dilatação em perfil extrudado de borracha vulcanizada
+M1130	Selante elástico à base de poliuretano
+M1131	Cordão de polietileno expandido de baixa densidade - D = 15,0 mm
+M1132	Junta de dilatação em elastômero e perfil VV - L = 20 mm e H = 40 mm
+M1134	Junta de dilatação em elastômero e perfil VV - L = 25 mm e H = 50 mm
+M1135	Pó de pedra
+M1136	Cordão de polietileno expandido de baixa densidade - D = 10,0 mm
+M1142	Junta de dilatação em elastômero e perfil VV - L = 35 mm e H = 60 mm
+M1150	Adesivo estrutural à base de resina epóxi bicomponente tipo ADE-52 ou similar
+M1151	Junta de dilatação em elastômero e perfil VV - L = 40 mm e H = 70 mm
+M1152	Junta de dilatação em elastômero e perfil VV - L = 50 mm e H = 80 mm
+M1176	Arame liso em aço galvanizado - D = 1,65 mm (16 BWG)
+M1205	Prego de ferro
+M1210	Pórtico metálico para vão de 15,9 m e vento de 35 m/s
+M1218	Projetor externo em alumínio fundido para lâmpada de até 2.000 W
+M1242	"Coroa diamantada - D = 15,87 mm (5/8"")"
+M1243	"Coroa diamantada - D = 19,50 mm (3/4"")"
+M1244	"Coroa diamantada - D = 25,40 mm (1"")"
+M1245	"Barra em aço SAE 1010/1020 roscada - D = 9,5 mm (3/8"")"
+M1300	Roller bit - Tooth cutter - série 8 - D = 700 mm
+M1301	Roller bit - Tooth cutter - série 8 - D = 800 mm
+M1302	Roller bit - Tooth cutter - série 8 - D = 900 mm
+M1303	Roller bit - Tooth cutter - série 8 - D = 1.000 mm
+M1304	Roller bit - Tooth cutter - série 8 - D = 1.100 mm
+M1305	Roller bit - Tooth cutter - série 8 - D = 1.200 mm
+M1306	Roller bit - Tooth cutter - série 8 - D = 1.300 mm
+M1307	Roller bit - Tooth cutter - série 13 - D = 1.400 mm
+M1308	Roller bit - Tooth cutter - série 13 - D = 1.500 mm
+M1309	Roller bit - Tooth cutter - série 13 - D = 1.600 mm
+M1310	Roller bit - Tooth cutter - série 13 - D = 1.700 mm
+M1311	Roller bit - Tooth cutter - série 13 - D = 1.800 mm
+M1312	Roller bit - Tooth cutter - cantilever - D = 600 mm
+M1313	Roller bit - TCI button cutter - cantilever - D = 600 mm
+M1314	Roller bit - TCI button cutter - série 8 - D = 700 mm
+M1315	Roller bit - TCI button cutter - série 8 - D = 800 mm
+M1316	Roller bit - TCI button cutter - série 8 - D = 900 mm
+M1317	Roller bit - TCI button cutter - série 8 - D = 1.000 mm
+M1318	Roller bit - TCI button cutter - série 8 - D = 1.100 mm
+M1319	Roller bit - TCI button cutter - série 8 - D = 1.200 mm
+M1320	Roller bit - TCI button cutter - série 8 - D = 1.300 mm
+M1321	Roller bit - TCI button cutter - série 13 - D = 1.400 mm
+M1322	Roller bit - TCI button cutter - série 13 - D = 1.500 mm
+M1323	Roller bit - TCI button cutter - série 13 - D = 1.600 mm
+M1324	Roller bit - TCI button cutter - série 13 - D = 1.700 mm
+M1325	Roller bit - TCI button cutter - série 13 - D = 1.800 mm
+M1328	Ripa de madeira - E = 4,0 cm e L = 1,5 cm
+M1337	Série de brocas integrais S11
+M1341	"Parafuso de cabeça sextavada em aço galvanizado - D = 15,875 mm (5/8"") e C = 101,600 mm (4"")"
+M1350	Muda de árvore ornamental com altura de 2,00 a 3,00 m
+M1351	Muda de árvore ornamental com altura de 1,00 a 2,00 m
+M1356	Muda de árvore ornamental com altura até 1,00 m
+M1358	Sarrafo em madeira de terceira - E = 2,5 cm e L = 5 cm
+M1359	Muda de árvore frutífera com altura de 2,00 a 3,00 m
+M1360	Muda de árvore frutífera com altura de 1,00 a 2,00 m
+M1361	Muda de árvore frutífera com altura até 1,00 m
+M1362	Tapete de floríferas com altura até 0,50 m
+M1364	Herbicida glifosato para aplicação localizada
+M1366	Desengraxante líquido biodegradável
+M1367	Chapa fina em aço galvanizado
+M1368	Pingadeira de elastômero com aba inclinada - L = 40 mm e H = 40 mm
+M1369	Selador acrílico para pintura
+M1370	Aditivo látex de polímero SBR para concreto e argamassa
+M1374	Chapa fina em aço ASTM A588 - Aço Corten
+M1375	Chapa grossa em aço ASTM A588 - Aço Corten
+M1376	Chapa fina em aço ASTM A36
+M1377	Treliça nervurada eletrossoldada em aço CA 60
+M1378	Chapa grossa em aço ASTM A36
+M1379	Argamassa polimérica monocomponente para reparos estruturais
+M1382	Areia grossa lavada
+M1383	Areia fina lavada
+M1384	Tubo em aço-carbono com funil cônico tremonha para lançamento de concreto
+M1385	Disco de corte diamantado para concreto e asfalto - D = 350 mm
+M1387	Adesivo estrutural à base de resina epóxi de média viscosidade
+M1388	Cordoalha tipo CP 177 RB para estais - D = 15,7 mm
+M1390	Adesivo estrutural à base de resina epóxi de baixa viscosidade
+M1391	Ponteiro para martelete - D = 22 mm e C = 1,00 m
+M1397	Eletrodo revestido E60XX
+M1398	Vareta em aço-carbono para solda oxiacetileno AWS A 5.2 R45
+M1399	Broca de widia - D = 14 mm e C = 150 mm
+M1400	Adesivo estrutural à base de resina epóxi de alta viscosidade
+M1401	Bico de adesão para injeção de adesivo estrutural à base de resina epóxi
+M1402	Bico de perfuração para injeção de adesivo estrutural à base de resina epóxi
+M1404	Aplicador manual de adesivo estrutural
+M1405	Disco diamantado para desbaste - D = 180 mm
+M1406	Broca de aço rápido - D = 12,5 mm e C = 151 mm
+M1408	Grelha metálica para canaletas - C = 1,00 m e L = 0,30 m
+M1409	Porta-grelha metálica - C = 1,00 m e L = 0,30 m
+M1429	Tábua de pinho de terceira - E = 2,5 cm
+M1432	Tampão de ferro fundido articulado para águas pluviais - DN 600 classe 400
+M1433	Grelha metálica para canaletas - C = 0,50 m e L = 0,50 m
+M1434	Porta-grelha metálica - C = 0,50 m e L = 0,50 m
+M1446	Geogrelha bidirecional em polipropileno extrudado - resistência à tração de 30 kN/m, deformação inferior a 5% e malha de 36 x 34 mm
+M1447	Geogrelha unidirecional em poliéster - resistência à tração longitudinal de 50 kN/m
+M1448	Geogrelha unidirecional em poliéster - resistência à tração longitudinal de 90 kN/m
+M1449	Geogrelha unidirecional em poliéster - resistência à tração longitudinal de 100 kN/m
+M1450	Geogrelha unidirecional em poliéster - resistência à tração longitudinal de 150 kN/m
+M1451	Geogrelha unidirecional em poliéster - resistência à tração longitudinal de 200 kN/m
+M1452	Geogrelha unidirecional em poliéster - resistência à tração longitudinal de 300 kN/m
+M1453	Geogrelha unidirecional em poliéster - resistência à tração longitudinal de 400 kN/m
+M1454	Geocélula em PEAD - H = 75 mm e célula de 289 cm²
+M1455	Geocélula em PEAD - H = 100 mm e célula de 289 cm²
+M1456	Geocélula em PEAD - H = 150 mm e célula de 289 cm²
+M1457	Geocélula em PEAD - H = 200 mm e célula de 289 cm²
+M1458	Geocélula em PEAD - H = 75 mm e célula de 460 cm²
+M1459	Geocélula em PEAD - H = 100 mm e célula de 460 cm²
+M1460	Geocélula em PEAD - H = 150 mm e célula de 460 cm²
+M1461	Geocélula em PEAD - H = 200 mm e célula de 460 cm²
+M1462	Geocélula em PEAD - H = 75 mm e célula de 1.206 cm²
+M1463	Geocélula em PEAD - H = 100 mm e célula de 1.206 cm²
+M1464	Geocélula em PEAD - H = 150 mm e célula de 1.206 cm²
+M1465	Geocélula em PEAD - H = 200 mm e célula de 1.206 cm²
+M1472	"Tubo de PVC rosqueável para água fria - D = 75 mm (3"")"
+M1481	"Coroa diamantada - D = 31,80 mm (1 1/4"")"
+M1496	"Coroa diamantada - D = 38,10 mm (1 1/2"")"
+M1498	"Coroa diamantada - D = 44,50 mm (1 3/4"")"
+M1518	"Coroa diamantada - D = 50,80 mm (2"")"
+M1519	"Coroa diamantada - D = 63,50 mm (2 1/2"")"
+M1520	"Coroa diamantada - D = 76,20 mm (3"")"
+M1526	"Coroa diamantada - D = 101,60 mm (4"")"
+M1527	Broca de widia - D = 10 mm e C = 150 mm
+M1528	Broca de widia - D = 13 mm e C = 150 mm
+M1546	Telha trapezoidal em aço zincado - E = 0,43 mm
+M1553	Geotêxtil não-tecido agulhado em poliéster - resistência à tração longitudinal de 31 kN/m
+M1556	Terra vegetal produzida
+M1575	Tinta látex à base de resina acrílica
+M1577	Tinta plástica à base de resina metacrílica aplicada a frio por dispersão ou extrusão
+M1585	Massa termoplástica aplicada por extrusão
+M1591	Suporte polimérico ecológico maciço colapsível para placa de sinalização - D = 6,4 cm
+M1600	Trilho TR25 em aço-carbono usado
+M1602	Trilho TR37 em aço-carbono usado
+M1603	Trilho TR45 em aço-carbono usado
+M1605	Trilho TR57 em aço-carbono usado
+M1606	Trilho TR68 em aço-carbono usado
+M1614	"Tubo em aço galvanizado com rosca BSP classe leve - D = 50 mm (2"")"
+M1616	"Tubo em aço galvanizado com rosca BSP classe leve - D = 20 mm (3/4"")"
+M1617	"Tubo em aço galvanizado com rosca BSP classe leve - D = 80 mm (3"")"
+M1618	"Tubo em aço galvanizado com rosca BSP classe leve - D = 100 mm (4"")"
+M1624	Suporte polimérico ecológico maciço colapsível para placa de sinalização - seção de 8 x 8 cm
+M1636	Suporte polimérico ecológico maciço colapsível para placa de sinalização - seção de 7 x 15 cm
+M1638	Mourão de madeira - H = 2,10 m e D = 0,10 m
+M1639	Mourão de madeira - H = 2,20 m e D = 0,15 m
+M1640	Nonel iniciador - C = 300,0 m
+M1642	"Coroa de botões esféricos - D = 130 mm (5 1/8"")"
+M1643	"Coroa de botões esféricos - D = 194 mm (7 5/8"")"
+M1644	"Coroa de botões esféricos - D = 251 mm (9 7/8"")"
+M1645	"Coroa de botões esféricos - D = 305 mm (12"")"
+M1646	"Coroa de botões esféricos - D = 355 mm (14"")"
+M1648	Dente de corte para trado ou caçamba de perfuração
+M1649	"Coroa de botões esféricos linha ST68 - D = 102 mm (4"")"
+M1650	"Coroa de botões esféricos para tirante autoinjetável - D = 87 mm (3 7/16"")"
+M1651	Tricone para tirante autoinjetável - D = 120 mm
+M1653	"Coroa piloto de botões esféricos para sistema autoperfurante - D = 76,2 mm (3"")"
+M1655	"Tubo de PVC ponta e bolsa para esgoto - D = 50 mm (2"")"
+M1656	"Tubo de PVC ponta e bolsa para esgoto - D = 75 mm (3"")"
+M1657	Tubo PEAD corrugado perfurado para drenagem - D = 170 mm
+M1658	Tubo PEAD corrugado perfurado para drenagem - D = 230 mm
+M1662	Suporte em madeira de eucalipto tratado - seção de 8 x 8 cm
+M1665	"Tubo de PVC rosqueável para água fria - D = 40 mm (1 1/2"")"
+M1673	"Tubo de PVC rosqueável para água fria - D = 100 mm (4"")"
+M1675	"Tubo de PVC rosqueável para água fria - D = 150 mm (6"")"
+M1702	Duto flexível de ventilação em PVC - D = 1,20 m
+M1719	Broca integral série H19 - D = 24 mm e C = 0,4 m
+M1720	Geotêxtil não-tecido agulhado em poliéster - resistência à tração longitudinal de 10 kN/m
+M1728	"Punho linha R25 para martelete perfurador e rompedor - D = 25 mm (1"")"
+M1729	"Haste linha R25 para martelete perfurador e rompedor - D = 25 mm (1"") e C = 1,00 m"
+M1730	"Luva de acoplamento linha R25 para martelete perfurador e rompedor - D = 25 mm (1"")"
+M1731	"Haste de perfuração simples para jet grouting - D = 88,9 mm (3 1/2"") e C = 3,00 m"
+M1732	"Luva em aço galvanizado com rosca BSP classe leve - D = 50 mm (2"")"
+M1733	Manta drenante em malha de polietileno e geotêxtil de polipropileno em uma das faces
+M1735	"Punho linha ST68 para perfuração - D = 80 mm (3 5/32"")"
+M1736	Adesivo à base de resina poliéster bicomponente para ancoragem
+M1737	"Tubo em aço-carbono para ar comprimido - D = 150 mm (6"")"
+M1739	"Haste linha T45 para perfuratriz sobre esteiras - D = 45,0 mm (1 3/4"") e C = 3,60 m"
+M1740	"Punho linha T45 para perfuratriz sobre esteiras - D = 45 mm (1 3/4"")"
+M1741	"Luva em aço linha T45 para perfuratriz sobre esteiras - D = 45,0 mm (1 3/4"")"
+M1742	"Coroa de botões esféricos linha T45 - D = 89 mm (3 1/2"")"
+M1747	Tubo em aço-carbono para sistema autoperfurante - D = 76,2 mm
+M1748	"Tubo em aço-carbono iniciador para sistema autoperfurante com anel da coroa piloto - D = 76,2 mm (3"") e C = 3 m"
+M1749	"Haste linha ST68 para perfuração - D = 87,0 mm (3 7/16"") e C = 1,83 m"
+M1750	"Hidromonitor com bico de injeção para jet grouting - D = 88,9 mm (3 1/2"")"
+M1751	Válvula manchete - D = 73 mm
+M1752	Borracha para obturador mecânico
+M1753	Disco de corte diamantado segmentado para concreto - D = 110 mm
+M1754	Conjunto de lâminas de corte para trituradora de galhos e troncos
+M1755	Pó calcário dolomítico
+M1756	Material formador de camada protetora para hidrossemeadura
+M1765	"Tubo em aço-carbono schedule 40 - D = 65 mm (2 1/2"")"
+M1773	Ancoragem regulável para estais de 19 cordoalhas - D = 15,7 mm
+M1774	Ancoragem regulável para estais de 31 cordoalhas - D = 15,7 mm
+M1775	Ancoragem regulável para estais de 37 cordoalhas - D = 15,7 mm
+M1776	Ancoragem regulável para estais de 55 cordoalhas - D = 15,7 mm
+M1777	Ancoragem regulável para estais de 61 cordoalhas - D = 15,7 mm
+M1778	Ancoragem regulável para estais de 73 cordoalhas - D = 15,7 mm
+M1779	Ancoragem regulável para estais de 91 cordoalhas - D = 15,7 mm
+M1780	Ancoragem fixa para estais de 19 cordoalhas - D = 15,7 mm
+M1781	Ancoragem fixa para estais de 31 cordoalhas - D = 15,7 mm
+M1782	Ancoragem fixa para estais de 37 cordoalhas - D = 15,7 mm
+M1783	Ancoragem fixa para estais de 55 cordoalhas - D = 15,7 mm
+M1784	Ancoragem fixa para estais de 61 cordoalhas - D = 15,7 mm
+M1785	Ancoragem fixa para estais de 73 cordoalhas - D = 15,7 mm
+M1786	Ancoragem fixa para estais de 91 cordoalhas - D = 15,7 mm
+M1787	Estaca de tutoramento - D = 5 cm e H = 2 m
+M1789	Ancoragem ativa para 31 cordoalhas - D = 15,2 mm
+M1790	Gás liquefeito de petróleo (GLP)
+M1795	Gás oxigênio
+M1796	Gás acetileno
+M1797	Fita de espuma EPDM para vedação com adesivo em uma face - E = 4 mm e L = 40 mm
+M1800	Manta asfáltica não-tecido em poliéster - antirraíz - E = 3 mm
+M1811	Longarina de madeira de primeira - L = 16 cm e E = 6 cm
+M1812	Estronca de madeira - D = 20 cm
+M1814	Tela metálica galvanizada dobrada em L - C = 2,0 m, L = 0,5 m e H = 0,5 m
+M1819	Cartucho de cimento - D = 25 mm e C = 320 mm
+M1820	Cartucho de resina poliéster - D = 38 mm e C = 500 mm
+M1844	Ancoragem ativa para 8 cordoalhas - D = 15,2 mm
+M1845	Ancoragem passiva aderente para 10 cordoalhas - D = 15,2 mm
+M1868	Tinta em pó à base de resina epóxi
+M1869	"Coroa de botões esféricos - D = 120 mm (4 3/4"")"
+M1870	Cunha metálica para cordoalha - D = 12,7 mm
+M1874	"Martelo de fundo DTH - DN = 102 mm (4"")"
+M1875	"Haste de perfuração com rosca API 2 3/8"" - D = 73 mm (2 7/8"")"
+M1876	Válvula manchete - D = 32 mm
+M1877	Válvula manchete - D = 40 mm
+M1879	Tubo PEAD PE 80 PN 6 - D = 40 mm
+M1880	Tubo PEAD PE 80 PN 16 - D = 20 mm
+M1894	"Cabo de aço - D = 16,00 mm (5/8"")"
+M1895	"Coroa de botões esféricos linha R25 - D = 48 mm (1 7/8"")"
+M1898	Pasta lubrificante para tubo PEAD
+M1899	Tela metálica de dupla torção em liga de zinco e alumínio com cabos de aço longitudinais - resistência longitudinal à tração de 121 kN/m - inclusive grampos e clipes de junção
+M1907	Tubo PEAD PE 80 PN 8 - D = 32 mm
+M1909	Tubo PEAD PE 80 PN 8 - D = 40 mm
+M1911	Tubo PEAD PE 80 PN 8 - D = 50 mm
+M1912	Tubo PEAD PE 80 PN 8 - D = 63 mm
+M1913	Tubo PEAD PE 80 PN 8 - D = 75 mm
+M1919	Tubo PEAD PE 80 PN 8 - D = 110 mm
+M1920	Duto flexível de poliéster aluminizado sem isolamento para exaustão - D = 263 mm
+M1922	Tubo de PVC espaguete - D = 14 mm
+M1923	Duto flexível de poliéster aluminizado sem isolamento para ventilação forçada - D = 161 mm
+M1926	Espaçador plástico tipo disco separador para tirante com 6 cordoalhas - D = 12,7 mm
+M1927	Espaçador plástico tipo disco separador para tirante com 8 cordoalhas - D = 12,7 mm
+M1928	Espaçador plástico tipo disco separador para tirante com 10 cordoalhas - D = 12,7 mm
+M1931	Espaçador plástico tipo disco separador para tirante com 12 cordoalhas - D = 12,7 mm
+M1935	Espaçador plástico tipo centralizador carambola para tirante de barra de aço - D = 32,0 mm
+M1936	Espaçador plástico tipo centralizador carambola para tirante de barra de aço - D = 30,0 mm
+M1937	Espaçador plástico tipo centralizador carambola para tirante de barra de aço - D = 40,0 mm
+M1941	Óleo tipo A1
+M1942	Espaçador plástico tipo centralizador carambola para tirante de barra de aço - D = 47,0 mm
+M1943	Cimento asfáltico de petróleo - CAP 50/70
+M1944	Cimento asfáltico de petróleo - CAP 150/200
+M1945	Cimento asfáltico de petróleo - CAP 85/100
+M1946	Emulsão asfáltica - RR-1C
+M1947	Emulsão asfáltica - RM-1C
+M1948	Espaçador plástico tipo centralizador carambola para tirante de barra de aço - D = 50,0 mm
+M1949	Emulsão asfáltica - RL-1C
+M1950	Emulsão asfáltica com polímero - RC-1C-E
+M1952	Cimento asfáltico de petróleo com polímero - CAP 150/200-E
+M1953	Aditivo asfáltico de reciclagem para misturas a quente
+M1954	Cimento Portland CP II - 32 - a granel
+M1955	Cimento asfáltico de petróleo com polímero - CAP 55/75-E
+M1956	Emulsão asfáltica com polímero - RR-2C-E
+M1958	Emulsão asfáltica com polímero - RM-1C-E
+M1959	Espaçador plástico tipo centralizador carambola para tirante de barra de aço - D = 53,0 mm
+M1960	Espaçador plástico tipo centralizador carambola para tirante de barra de aço - D = 57,0 mm
+M1961	Espaçador plástico tipo centralizador carambola para tirante de barra de aço - D = 63,0 mm
+M1962	Espaçador plástico tipo centralizador carambola para tirante de barra de aço - D = 69,0 mm
+M1965	Cantoneira em ferro de abas iguais - L = 63,5 mm e E = 9,53 mm
+M1966	Defensa metálica maleável simples
+M1967	Defensa metálica maleável dupla
+M1968	Defensa metálica semimaleável simples
+M1969	Defensa metálica semimaleável dupla
+M1970	Dente de corte para fresadora de 155 kW
+M1971	Módulo de transição de defensa metálica tipo dupla onda com lâmina adicional para barreira rígida
+M1974	Dente de corte para fresadora de 455 kW
+M1976	Terminal aéreo de defensa metálica (tipo A)
+M1977	Terminal de ancoragem de defensa metálica em barreira rígida (tipo D)
+M1979	Luva em aço para emenda de tirantes - D = 38 mm e C = 115 mm
+M1980	Luva em aço para emenda de tirantes - D = 48 mm e C = 120 mm
+M1981	Luva em aço para emenda de tirantes - D = 60 mm e C = 160 mm
+M1982	Luva em aço para emenda de tirantes - D = 50 mm e C = 130 mm
+M1983	Luva em aço para emenda de tirantes - D = 63 mm e C = 180 mm
+M1984	Luva em aço para emenda de tirantes - D = 73 mm e C = 180 mm
+M1985	Luva em aço para emenda de tirantes - D = 73 mm e C = 200 mm
+M1986	Luva em aço para emenda de tirantes - D = 82 mm e C = 200 mm
+M1987	Luva em aço para emenda de tirantes - D = 89 mm e C = 210 mm
+M1988	Luva em aço para emenda de tirantes - D = 97 mm e C = 210 mm
+M1990	Placa de ancoragem para tirante de barra de aço - E = 16,0 mm e seção de 160 x 160 mm
+M1991	Placa de ancoragem para tirante de barra de aço - E = 16,0 mm e seção de 200 x 200 mm
+M1994	Placa de ancoragem para tirante de barra de aço - E = 22,0 mm e seção de 200 x 200 mm
+M1996	Amortecedor retrátil tipo TAU II paralelo PCB ou similar para velocidade de projeto de 100 km/h
+M1997	Amortecedor retrátil tipo TAU II combinado PCB ou similar para velocidade de projeto de 100 km/h e âncora traseira de 900 mm
+M1998	Amortecedor retrátil tipo TAU II combinado PCB ou similar para velocidade de projeto de 100 km/h e âncora traseira de 1.060 mm
+M1999	Amortecedor retrátil tipo TAU II combinado PCB ou similar para velocidade de projeto de 100 km/h e âncora traseira de 1.220 mm
+M2000	Amortecedor retrátil tipo TAU II combinado PCB ou similar para velocidade de projeto de 100 km/h e âncora traseira de 1.370 mm
+M2001	Dispositivo de ancoragem de fixação elástica Pandrol - ombreira
+M2002	Amortecedor retrátil tipo TAU II combinado PCB ou similar para velocidade de projeto de 100 km/h e âncora traseira de 1.520 mm
+M2003	Amortecedor retrátil tipo TAU II afunilado PCB ou similar para velocidade de projeto de 100 km/h e âncora traseira de 1.680 mm
+M2004	Amortecedor retrátil tipo TAU II afunilado PCB ou similar para velocidade de projeto de 100 km/h e âncora traseira de 1.830 mm
+M2005	Placa de ancoragem para tirante de barra de aço - E = 32,0 mm e seção de 250 x 250 mm
+M2006	Placa de ancoragem para tirante de barra de aço - E = 38,0 mm e seção de 250 x 250 mm
+M2007	Placa de ancoragem para tirante de barra de aço - E = 51,0 mm e seção de 300 x 300 mm
+M2008	Placa de ancoragem para tirante de barra de aço - E = 64,0 mm e seção de 350 x 350 mm
+M2009	Placa de ancoragem para tirante com 6 cordoalhas de D = 12,7 mm
+M2010	Placa de ancoragem para tirante com 8 cordoalhas de D = 12,7 mm
+M2011	Placa de ancoragem para tirante com 10 cordoalhas de D = 12,7 mm
+M2012	Placa de ancoragem para tirante com 12 cordoalhas de D = 12,7 mm
+M2014	Mourão de madeira - H = 2,20 m e D = 0,10 m
+M2016	Amortecedor retrátil tipo TAU II afunilado PCB ou similar para velocidade de projeto de 100 km/h e âncora traseira de 1.980 mm
+M2017	Porca em aço para ancoragem de tirantes - D = 38 mm e C = 55 mm
+M2018	Gastalho - L = 10 cm e E = 2 cm
+M2019	Porca em aço para ancoragem de tirantes - D = 38 mm e C = 60 mm
+M2020	Porca em aço para ancoragem de tirantes - D = 48 mm e C = 65 mm
+M2021	Amortecedor retrátil tipo TAU II afunilado PCB ou similar para velocidade de projeto de 100 km/h e âncora traseira de 2.130 mm
+M2024	Cordel detonante NP 10
+M2025	Retardo de cordel
+M2026	Estopim
+M2027	Tinta à base de resina acrílica estirenada para demarcação viária
+M2028	"Coroa de botões cônicos - TCI tricone - D = 75 mm (2 15/16"")"
+M2029	Porca em aço para ancoragem de tirantes - D = 60 mm e C = 65 mm
+M2030	Porca em aço para ancoragem de tirantes - D = 73 mm e C = 80 mm
+M2031	Porca em aço para ancoragem de tirantes - D = 73 mm e C = 100 mm
+M2032	Porca em aço para ancoragem de tirantes - D = 82 mm e C = 100 mm
+M2033	Porca em aço para ancoragem de tirantes - D = 89 mm e C = 100 mm
+M2034	Solvente para tinta à base de resina acrílica
+M2035	Porca em aço para ancoragem de tirantes - D = 97 mm e C = 110 mm
+M2036	Tinta à base de resina acrílica emulsionada em água para demarcação viária
+M2037	Microesferas refletivas de vidro tipo I-B
+M2038	Microesferas refletivas de vidro tipo II-A
+M2040	Massa termoplástica para aspersão
+M2041	Adesivo à base de resina poliéster
+M2042	Emulsão explosiva encartuchada
+M2044	Tinta à base de resina acrílica emulsionada em água para pré-marcação viária
+M2045	Microesferas refletivas de vidro tipo II-C
+M2046	"Coroa de botões cônicos - TCI tricone - D = 121 mm (4 3/4"")"
+M2047	Tirante autoinjetável de aço - tensão de escoamento = 440 MPa, tensão de ruptura = 580 MPa, seção de 684 mm² e D = 40 mm
+M2048	Tirante autoinjetável de aço - tensão de escoamento = 470 MPa, tensão de ruptura = 600 MPa, seção de 822 mm² e D = 40 mm
+M2049	Tirante autoinjetável de aço - tensão de escoamento = 700 MPa, tensão de ruptura = 830 MPa, seção de 936 mm² e D = 40 mm
+M2050	Geotêxtil não-tecido agulhado em poliéster - resistência à tração longitudinal de 9 kN/m
+M2051	Geotêxtil não-tecido agulhado em poliéster - resistência à tração longitudinal de 14 kN/m
+M2052	Tirante autoinjetável de aço - tensão de escoamento = 630 MPa, tensão de ruptura = 740 MPa, seção de 1.330 mm² e D = 50 mm
+M2053	Tirante autoinjetável de aço - tensão de escoamento = 630 MPa, tensão de ruptura = 740 MPa, seção de 1.569 mm² e D = 50 mm
+M2054	Tirante de barra de aço - tensão de escoamento = 600 MPa, tensão de ruptura = 720 MPa e D = 30 mm
+M2055	Tirante de barra de aço - tensão de escoamento = 600 MPa, tensão de ruptura = 720 MPa e D = 40 mm
+M2056	Tirante de barra de aço - tensão de escoamento = 680 MPa, tensão de ruptura = 870 MPa e D = 44 mm
+M2057	Tirante de barra de aço - tensão de escoamento = 600 MPa, tensão de ruptura = 720 MPa e D = 50 mm
+M2058	Tirante de barra de aço - tensão de escoamento = 600 MPa, tensão de ruptura = 720 MPa e D = 53 mm
+M2059	Tirante de barra de aço - tensão de escoamento = 600 MPa, tensão de ruptura = 720 MPa e D = 57 mm
+M2060	Amortecedor retrátil tipo TAU II afunilado PCB ou similar para velocidade de projeto de 100 km/h e âncora traseira de 2.290 mm
+M2061	Amortecedor retrátil tipo TAU II afunilado PCB ou similar para velocidade de projeto de 100 km/h e âncora traseira de 2.440 mm
+M2062	"Coroa de botões esféricos linha T38 - D = 64 mm (2 1/2"")"
+M2063	Tirante de barra de aço - tensão de escoamento = 600 MPa, tensão de ruptura = 720 MPa e D = 63 mm
+M2064	Termoplástico pré-formado - E = 2,00 mm
+M2065	"Haste linha T38 para perfuratriz sobre esteiras - D = 38,0 mm (1 1/2"") e C = 3,05 m"
+M2066	"Luva em aço linha T38 para perfuratriz sobre esteiras - D = 38,0 mm (1 1/2"")"
+M2067	"Punho linha T38 para perfuratriz sobre esteiras - D = 38 mm (1 1/2"")"
+M2069	Tirante de barra de aço - tensão de escoamento = 600 MPa, tensão de ruptura = 720 MPa e D = 69 mm
+M2070	"Haste linha R/T38 - R32 para jumbo hidráulico - D = 38 mm (1 1/2"") e C = 4,50 m"
+M2071	"Coroa de botões esféricos linha R32 - D = 51 mm (2"")"
+M2072	"Luva de acoplamento linha T38 para jumbo hidráulico - D = 38,0 mm (1 1/2"")"
+M2073	"Punho linha T38 para jumbo hidráulico - D = 38 mm (1 1/2"")"
+M2074	Cartucho de absorção de energia para amortecedor retrátil - tipo A
+M2075	Cartucho de absorção de energia para amortecedor retrátil - tipo B
+M2079	Fio de poliamida Nº 40 - E = 0,40 mm
+M2087	Placa de ancoragem para tirante de barra de aço - E = 25,4 mm e seção de 225 x 225 mm
+M2088	Placa de ancoragem para tirante de barra de aço - E = 20,0 mm e seção de 200 x 200 mm
+M2089	Porca sextavada em aço para ancoragem de tirantes - D = 50 mm e C = 85 mm
+M2090	Porca em aço para ancoragem de tirantes - D = 73 mm e C = 60 mm
+M2091	Porca sextavada em aço para ancoragem de tirantes - D = 50 mm e C = 50 mm
+M2092	Emulsão asfáltica para imprimação
+M2093	Material fresado
+M2094	Porca em aço para ancoragem de tirantes - D = 49 mm e C = 60 mm
+M2095	Porca em aço para ancoragem de tirantes - D = 60 mm e C = 90 mm
+M2096	Porca em aço para ancoragem de tirantes - D = 60 mm e C = 110 mm
+M2097	Emulsão asfáltica - RR-2C
+M2100	Placa de ancoragem para tirante de barra de aço - E = 16,0 mm e seção de 140 x 140 mm
+M2101	Porca sextavada em aço para ancoragem de tirantes - D = 41 mm e C = 50 mm
+M2102	Adesivo à base de PVA
+M2110	Mandíbula móvel para britador - abertura de alimentação com L = 930 mm
+M2111	Mandíbula fixa para britador - abertura de alimentação com L = 930 mm
+M2112	Manta do britador cônico HP200 ou similar
+M2113	Revestimento do bojo interno do britador cônico HP200 ou similar
+M2114	Cunha lateral superior para britador
+M2115	Cunha lateral inferior para britador
+M2117	Meio tubo de concreto simples - D = 0,40 m
+M2118	Calha metálica semicircular corrugada e galvanizada, incluindo fixações - D = 400 mm
+M2119	Mourão de madeira - H = 2,80 m e D = 0,15 m
+M2128	Tinta esmalte sintético acetinado
+M2130	Eletrodo revestido E70XX
+M2131	Eletrodo revestido E80XX
+M2135	Nonel de coluna (túnel) - C = 4,8 m
+M2137	"Tubo de PVC soldável para água fria - D = 50 mm (2"")"
+M2138	Nonel de coluna - C = 12,0 m
+M2140	Coroa de diamante linha AWG
+M2141	Nonel de iniciação para fogacho - C = 6,0 m
+M2142	Nonel de coluna - C = 4,8 m
+M2143	Nonel de ligação - C = 6,0 m
+M2144	Nonel de coluna - C = 6,0 m
+M2145	Série de brocas integrais S12
+M2146	Nonel iniciador - C = 150,0 m
+M2147	Dente de corte para recicladora
+M2148	Porta-dente de corte para fresadora e recicladora a frio
+M2150	Selante elástico à base de poliuretano e asfalto
+M2152	Aditivo de cura para concreto
+M2153	Coroa de diamante linha HWG
+M2156	Coroa de diamante linha NWG
+M2158	Argamassa asfáltica
+M2160	Tubo PEAD corrugado perfurado para drenagem - D = 100 mm
+M2162	Coroa de widia linha AWG
+M2163	Tubo de concreto armado PA1 - D = 0,40 m
+M2164	Tubo de concreto armado PA2 - D = 0,40 m
+M2165	Tubo de concreto armado PA3 - D = 0,40 m
+M2166	Tubo de concreto armado PA4 - D = 0,40 m
+M2167	Tubo de concreto armado PA1 - D = 0,60 m
+M2168	Tubo de concreto armado PA2 - D = 0,60 m
+M2169	Tubo de concreto armado PA3 - D = 0,60 m
+M2170	Tubo de concreto armado PA4 - D = 0,60 m
+M2171	Tubo de concreto armado PA1 - D = 0,80 m
+M2172	Tubo de concreto armado PA2 - D = 0,80 m
+M2173	Tubo de concreto armado PA3 - D = 0,80 m
+M2174	Tubo de concreto armado PA4 - D = 0,80 m
+M2175	Tubo de concreto armado PA1 - D = 1,00 m
+M2176	Tubo de concreto armado PA2 - D = 1,00 m
+M2177	Tubo de concreto armado PA3 - D = 1,00 m
+M2178	Tubo de concreto armado PA4 - D = 1,00 m
+M2179	Tubo de concreto armado PA1 - D = 1,20 m
+M2180	Tubo de concreto armado PA2 - D = 1,20 m
+M2181	Tubo de concreto armado PA3 - D = 1,20 m
+M2182	Tubo de concreto armado PA4 - D = 1,20 m
+M2183	Tubo de concreto armado PA1 - D = 1,50 m
+M2184	Tubo de concreto armado PA2 - D = 1,50 m
+M2185	Tubo de concreto armado PA3 - D = 1,50 m
+M2186	Tubo de concreto armado PA4 - D = 1,50 m
+M2187	Tubo de concreto armado PA1 - D = 0,50 m
+M2188	Tubo de concreto armado PA2 - D = 0,50 m
+M2189	Tubo de concreto armado PA3 - D = 0,50 m
+M2190	Tubo de concreto armado PA4 - D = 0,50 m
+M2192	Coroa de widia linha HWG
+M2193	Coroa de widia linha NWG
+M2197	Haste de paredes paralelas com niple linha NW
+M2198	Trilho UIC60 em aço-carbono - C = 12 m
+M2200	Trilho TR45 em aço-carbono - C = 12 m
+M2202	Trilho TR57 em aço-carbono - C = 12 m
+M2204	Trilho TR68 em aço-carbono - C = 12 m
+M2206	Lubrificador de trilhos e de flanges de rodas
+M2207	Tirefão - D = 24 mm e C = 188 mm
+M2208	Tirefão - D = 22 mm e C = 155 mm
+M2209	Retensor para via férrea de TR45
+M2210	Retensor para via férrea de TR57
+M2211	Retensor para via férrea de TR68
+M2213	Placa de apoio em aço laminado para UIC60 com fixação rígida
+M2214	Grampo elástico Pandrol para fixação elástica
+M2215	Placa de apoio em aço laminado para TR45 com fixação elástica
+M2216	Placa de apoio em aço laminado para TR57 com fixação elástica
+M2217	Placa de apoio em aço laminado para TR68 com fixação elástica
+M2218	Placa de apoio em aço laminado para TR45 com fixação rígida
+M2219	Placa de apoio em aço laminado para TR57 com fixação rígida
+M2220	Placa de apoio em aço laminado para TR68 com fixação rígida
+M2221	Retensor para via férrea de UIC60
+M2222	Placa de apoio em aço laminado para UIC60 com fixação elástica
+M2225	Tala de junção TJ 45 não isolada com 6 furos
+M2227	Tala de junção TJ 57 não isolada com 6 furos
+M2229	Tala de junção TJ 68 não isolada com 6 furos
+M2233	Parafuso de cabeça abaulada em aço inox com porca e arruela de pressão para tala de junção - D = 25,4 mm
+M2234	Tala de junção TJ 60 não isolada com 6 furos
+M2236	AMV tipo TR45, abertura 1:8, bitola métrica
+M2237	AMV tipo TR45, abertura 1:10, bitola métrica
+M2238	AMV tipo TR45, abertura 1:12, bitola métrica
+M2239	AMV tipo TR45, abertura 1:14, bitola métrica
+M2240	AMV tipo TR57, abertura 1:8, bitola métrica
+M2241	AMV tipo TR57, abertura 1:10, bitola métrica
+M2242	AMV tipo TR57, abertura 1:12, bitola métrica
+M2243	AMV tipo TR57, abertura 1:14, bitola métrica
+M2244	AMV tipo TR57, abertura 1:20, bitola métrica
+M2245	AMV tipo TR68, abertura 1:10, bitola métrica
+M2246	AMV tipo TR68, abertura 1:12, bitola métrica
+M2247	AMV tipo TR68, abertura 1:14, bitola métrica
+M2248	AMV tipo UIC60, abertura 1:10, bitola métrica
+M2249	AMV tipo TR68, abertura 1:20, bitola métrica
+M2250	AMV tipo TR45, abertura 1:8, bitola larga
+M2251	AMV tipo TR45, abertura 1:10, bitola larga
+M2252	AMV tipo TR45, abertura 1:12, bitola larga
+M2253	AMV tipo TR45, abertura 1:14, bitola larga
+M2254	AMV tipo TR57, abertura 1:8, bitola larga
+M2255	AMV tipo TR57, abertura 1:10, bitola larga
+M2256	AMV tipo TR57, abertura 1:12, bitola larga
+M2257	AMV tipo TR57, abertura 1:14, bitola larga
+M2258	AMV tipo TR57, abertura 1:20, bitola larga
+M2259	AMV tipo TR68, abertura 1:10, bitola larga
+M2260	AMV tipo TR68, abertura 1:12, bitola larga
+M2261	AMV tipo TR68, abertura 1:14, bitola larga
+M2262	AMV tipo UIC60, abertura 1:10, bitola larga
+M2263	AMV tipo TR68, abertura 1:20, bitola larga
+M2264	AMV tipo TR45, abertura 1:8, bitola mista
+M2265	AMV tipo TR45, abertura 1:10, bitola mista
+M2266	AMV tipo TR45, abertura 1:12, bitola mista
+M2267	AMV tipo TR45, abertura 1:14, bitola mista
+M2268	AMV tipo TR57, abertura 1:8, bitola mista
+M2269	AMV tipo TR57, abertura 1:10, bitola mista
+M2270	AMV tipo TR57, abertura 1:12, bitola mista
+M2271	AMV tipo TR57, abertura 1:14, bitola mista
+M2272	AMV tipo TR57, abertura 1:20, bitola mista
+M2273	AMV tipo TR68, abertura 1:10, bitola mista
+M2274	AMV tipo TR68, abertura 1:12, bitola mista
+M2275	AMV tipo TR68, abertura 1:14, bitola mista
+M2276	Revestimento com conector linha AW
+M2277	AMV tipo TR68, abertura 1:20, bitola mista
+M2281	Dormente de madeira bitola larga - C = 280 cm, L = 24 cm e H = 17 cm
+M2282	Dormente de madeira bitola métrica - C = 200 cm, L = 22 cm e H = 16 cm
+M2284	Revestimento com conector linha HW
+M2285	Revestimento com conector linha NW
+M2292	AMV tipo UIC60, abertura 1:12, bitola métrica
+M2293	AMV tipo UIC60, abertura 1:14, bitola métrica
+M2294	AMV tipo UIC60, abertura 1:20, bitola métrica
+M2298	AMV tipo UIC60, abertura 1:10, bitola mista
+M2299	AMV tipo UIC60, abertura 1:12, bitola mista
+M2300	AMV tipo UIC60, abertura 1:14, bitola mista
+M2301	AMV tipo UIC60, abertura 1:20, bitola mista
+M2303	Sapata de widia linha NW
+M2304	Broca de arraste com três asas linha NW
+M2308	Dormente de madeira para pontes - C = 300 cm, L = 25 cm e H = 20 cm
+M2313	AMV tipo UIC60, abertura 1:12, bitola larga
+M2314	AMV tipo UIC60, abertura 1:14, bitola larga
+M2316	AMV tipo UIC60, abertura 1:20, bitola larga
+M2317	Tubo de revestimento em aço-carbono schedule 40 para estaca raiz - ponteira schedule 80, D = 141,3 mm, peso 24 kg/m
+M2318	Tubo de revestimento em aço-carbono schedule 40 para estaca raiz - ponteira schedule 80, D = 168,3 mm, peso 31 kg/m
+M2319	Tubo de revestimento em aço-carbono schedule 40 para estaca raiz - ponteira schedule 80, D = 219,1 mm, peso 47 kg/m
+M2320	Tubo de revestimento em aço-carbono schedule 40 para estaca raiz - ponteira schedule 80, D = 273,0 mm, peso 67 kg/m
+M2321	Tubo de revestimento em aço-carbono schedule 40 para estaca raiz - ponteira schedule 80, D = 323,8 mm, peso 90 kg/m
+M2322	Tubo de revestimento em aço-carbono schedule 40 para estaca raiz - ponteira schedule 80, D = 406,0 mm, peso 143 kg/m
+M2325	Anel de compensação angular para tirantes com diâmetro de 30 mm
+M2326	Anel de compensação angular para tirantes com diâmetro de 32 mm
+M2327	Anel de compensação angular para tirantes com diâmetro de 40 mm
+M2328	Anel de compensação angular para tirantes com diâmetro de 44 mm
+M2329	Anel de compensação angular para tirantes com diâmetro de 50 mm
+M2330	Anel de compensação angular para tirantes com diâmetro de 53 mm
+M2331	Anel de compensação angular para tirantes com diâmetro de 57 mm
+M2332	Anel de compensação angular para tirantes com diâmetro de 63 mm
+M2333	Anel de compensação angular para tirantes com diâmetro de 69 mm
+M2334	Coroa de widia linha BWG
+M2335	Jogo de dormentes de concreto para AMV 1:10, bitola métrica
+M2336	Jogo de dormentes de concreto para AMV 1:10, bitola larga
+M2337	Jogo de dormentes de concreto para AMV 1:10, bitola mista
+M2338	Jogo de dormentes de concreto para AMV 1:12, bitola métrica
+M2339	Jogo de dormentes de concreto para AMV 1:12, bitola larga
+M2340	Jogo de dormentes de concreto para AMV 1:12, bitola mista
+M2341	Jogo de dormentes de concreto para AMV 1:14, bitola métrica
+M2342	Jogo de dormentes de concreto para AMV 1:14, bitola larga
+M2343	Jogo de dormentes de concreto para AMV 1:14, bitola mista
+M2344	Jogo de dormentes de concreto para AMV 1:20, bitola métrica
+M2345	Jogo de dormentes de concreto para AMV 1:20, bitola larga
+M2346	Jogo de dormentes de concreto para AMV 1:20, bitola mista
+M2352	Conjunto para solda aluminotérmica de TR45 - porção, fôrmas, acendedor, pasta de vedação e cadinho descartável
+M2353	Conjunto para solda aluminotérmica de TR57 - porção, fôrmas, acendedor, pasta de vedação e cadinho descartável
+M2354	Conjunto para solda aluminotérmica de TR68 - porção, fôrmas, acendedor, pasta de vedação e cadinho descartável
+M2355	Conjunto para solda aluminotérmica de UIC60 - porção, fôrmas, acendedor, pasta de vedação e cadinho descartável
+M2356	Brita padrão para lastro ferroviário
+M2358	Palmilha de borracha para dormente de concreto
+M2364	"Broca para furar trilho - D = 29 mm (1 1/8"")"
+M2365	Disco de corte abrasivo para máquina para serrar trilho - D = 350 mm
+M2370	Dormentes de madeira para AMV
+M2379	Coroa de diamante linha BWG
+M2383	Revestimento com conector linha BW
+M2386	Corda de poliamida - D = 12,0 mm e capacidade de carga de 2.200 kg
+M2388	Broca de widia - D = 16 mm e C = 150 mm
+M2389	Broca de widia - D = 19 mm e C = 160 mm
+M2419	Parafuso de cabeça abaulada em aço inox com porca e arruela - D = 6 mm (M6) e C = 30 mm
+M2420	Parafuso de cabeça abaulada em aço inox com porca e arruela - D = 8 mm (M8) e C = 50 mm
+M2421	"Mangueira cristal trançada de PVC com pressão de trabalho de 1,50 MPa (250 psi) - D = 9,5 mm (3/8"")"
+M2423	Fôrma plástica para nicho de protensão de cordoalha - D = 15,2 mm
+M2424	Fôrma plástica para nicho de protensão de cordoalha - D = 12,7 mm
+M2425	Cordoalha engraxada tipo CP 190 RB - D = 15,2 mm
+M2426	Cordoalha engraxada tipo CP 190 RB - D = 12,7 mm
+M2427	Bainha metálica para protensão - D = 35 mm
+M2428	Bainha metálica para protensão - D = 30 mm
+M2429	Ancoragem passiva aderente para 8 cordoalhas - D = 15,2 mm
+M2430	Ancoragem passiva aderente para 31 cordoalhas - D = 15,2 mm
+M2431	Ancoragem ativa para cordoalha engraxada - D = 12,7 mm
+M2432	Ancoragem ativa para cordoalha engraxada - D = 15,2 mm
+M2433	Ancoragem passiva aderente para 10 cordoalhas - D = 12,7 mm
+M2434	Ancoragem passiva aderente para 12 cordoalhas - D = 12,7 mm
+M2435	Ancoragem passiva aderente para 12 cordoalhas - D = 15,2 mm
+M2436	Ancoragem passiva aderente para 15 cordoalhas - D = 12,7 mm
+M2437	Ancoragem passiva aderente para 15 cordoalhas - D = 15,2 mm
+M2438	Ancoragem passiva aderente para 19 cordoalhas - D = 12,7 mm
+M2439	Ancoragem passiva aderente para 19 cordoalhas - D = 15,2 mm
+M2440	Ancoragem passiva aderente para 22 cordoalhas - D = 12,7 mm
+M2441	Ancoragem passiva aderente para 22 cordoalhas - D = 15,2 mm
+M2442	Ancoragem passiva aderente para 27 cordoalhas - D = 12,7 mm
+M2443	Ancoragem passiva aderente para 27 cordoalhas - D = 15,2 mm
+M2444	Ancoragem passiva aderente para 31 cordoalhas - D = 12,7 mm
+M2445	Ancoragem passiva aderente para 4 cordoalhas - D = 12,7 mm
+M2446	Ancoragem passiva aderente para 4 cordoalhas - D = 15,2 mm
+M2447	Ancoragem passiva aderente para 6 cordoalhas - D = 12,7 mm
+M2448	Ancoragem passiva aderente para 6 cordoalhas - D = 15,2 mm
+M2449	Ancoragem passiva aderente para 7 cordoalhas - D = 12,7 mm
+M2450	Ancoragem passiva aderente para 7 cordoalhas - D = 15,2 mm
+M2451	Ancoragem passiva aderente para 8 cordoalhas - D = 12,7 mm
+M2452	Ancoragem passiva aderente para 9 cordoalhas - D = 12,7 mm
+M2453	Ancoragem passiva aderente para 9 cordoalhas - D = 15,2 mm
+M2454	Ancoragem passiva aderente para lajes para 1 cordoalha - D = 12,7 mm
+M2455	Ancoragem passiva aderente para lajes para 1 cordoalha - D = 15,2 mm
+M2456	Ancoragem passiva aderente para lajes para 2 cordoalhas - D = 12,7 mm
+M2457	Ancoragem passiva aderente para lajes para 2 cordoalhas - D = 15,2 mm
+M2458	Ancoragem passiva aderente para lajes para 3 cordoalhas - D = 12,7 mm
+M2459	Ancoragem passiva aderente para lajes para 3 cordoalhas - D = 15,2 mm
+M2460	Ancoragem passiva aderente para lajes para 4 cordoalhas - D = 12,7 mm
+M2461	Ancoragem passiva aderente para lajes para 4 cordoalhas - D = 15,2 mm
+M2462	"Mangueira cristal trançada de PVC com pressão de trabalho de 1,50 MPa (250 psi) - D = 19,0 mm (3/4"")"
+M2465	Bainha metálica para protensão - D = 40 mm
+M2466	Bainha metálica para protensão - D = 45 mm
+M2467	Bainha metálica para protensão - D = 50 mm
+M2468	Bainha metálica para protensão - D = 55 mm
+M2469	Bainha metálica para protensão - D = 60 mm
+M2470	Bainha metálica para protensão - D = 65 mm
+M2471	Bainha metálica para protensão - D = 70 mm
+M2472	Bainha metálica para protensão - D = 75 mm
+M2473	Bainha metálica para protensão - D = 80 mm
+M2474	Bainha metálica para protensão - D = 85 mm
+M2475	Bainha metálica para protensão - D = 90 mm
+M2476	Bainha metálica para protensão - D = 95 mm
+M2477	Bainha metálica para protensão - D = 100 mm
+M2478	Bainha metálica para protensão - D = 110 mm
+M2479	Bainha metálica para protensão - D = 120 mm
+M2480	Bainha metálica para protensão - D = 130 mm
+M2481	Bainha metálica ovalizada para protensão - seção de 19 x 36 mm
+M2482	Bainha metálica ovalizada para protensão - seção de 19 x 48 mm
+M2483	Bainha metálica ovalizada para protensão - seção de 19 x 62 mm
+M2484	Bainha metálica ovalizada para protensão - seção de 22 x 32 mm
+M2485	Bainha metálica ovalizada para protensão - seção de 22 x 55 mm
+M2486	Bainha metálica ovalizada para protensão - seção de 22 x 73 mm
+M2487	Espaçador plástico tipo centralizador carambola para grampo de barra de aço - D ? 25,4 mm
+M2488	Cinta para elevação de cargas tipo Grab com 1 ramal, anel de suspensão e gancho - C = 3 m a 5 m, capacidade de carga de 5.000 kg, F. S. = 4:1
+M2489	Cinta para elevação de cargas tipo Grab com 2 ramais, anel de suspensão e ganchos - C = 3 m a 5 m, capacidade de carga de 5.000 kg, F. S. = 4:1
+M2490	Cinta para elevação de cargas tipo sling com 1 ramal - C = 2 m a 3 m, capacidade de carga de 1.000 kg, F. S. = 7:1
+M2500	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,2 mm e D = 1,2 m
+M2501	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,2 mm e D = 1,4 m
+M2502	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,2 mm e D = 1,6 m
+M2503	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,2 mm e D = 1,8 m
+M2504	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,2 mm e D = 2,0 m
+M2505	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,2 mm e D = 2,2 m
+M2506	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,2 mm e D = 2,4 m
+M2507	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,2 mm e D = 2,6 m
+M2508	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,2 mm e D = 2,8 m
+M2509	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,2 mm e D = 3,0 m
+M2510	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,7 mm e D = 3,2 m
+M2511	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,7 mm e D = 3,4 m
+M2512	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,7 mm e D = 3,6 m
+M2513	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,7 mm e D = 3,8 m
+M2514	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,7 mm e D = 4,0 m
+M2515	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,4 mm e D = 4,2 m
+M2516	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,4 mm e D = 4,4 m
+M2517	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,4 mm e D = 4,6 m
+M2518	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,9 mm e D = 4,8 m
+M2519	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,9 mm e D = 5,0 m
+M2520	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 2,2 mm e D = 1,2 m
+M2521	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 2,2 mm e D = 1,4 m
+M2522	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 2,2 mm e D = 1,6 m
+M2523	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 2,2 mm e D = 1,8 m
+M2524	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 2,2 mm e D = 2,0 m
+M2525	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 2,2 mm e D = 2,2 m
+M2526	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 2,2 mm e D = 2,4 m
+M2527	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 2,2 mm e D = 2,6 m
+M2528	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 2,2 mm e D = 2,8 m
+M2529	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 2,2 mm e D = 3,0 m
+M2530	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 2,7 mm e D = 3,2 m
+M2531	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 1,60 mm e D = 0,60 m
+M2532	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 1,60 mm e D = 0,70 m
+M2533	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 1,60 mm e D = 0,80 m
+M2534	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 1,60 mm e D = 0,90 m
+M2535	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 1,60 mm e D = 1,00 m
+M2536	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 1,60 mm e D = 1,10 m
+M2537	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 1,60 mm e D = 1,20 m
+M2538	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 1,60 mm e D = 1,30 m
+M2539	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 1,60 mm e D = 1,40 m
+M2540	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 1,60 mm e D = 1,50 m
+M2541	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 1,60 mm e D = 1,60 m
+M2542	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 1,60 mm e D = 1,70 m
+M2543	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 1,60 mm e D = 1,80 m
+M2544	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 2,00 mm e D = 1,90 m
+M2545	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 2,00 mm e D = 2,00 m
+M2546	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 2,00 mm e D = 2,10 m
+M2547	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 2,00 mm e D = 2,20 m
+M2548	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 2,00 mm e D = 2,30 m
+M2549	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 2,70 mm e D = 2,40 m
+M2550	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 3,40 mm e D = 2,50 m
+M2551	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 3,40 mm e D = 2,60 m
+M2552	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 3,40 mm e D = 2,70 m
+M2553	Chapa múltipla metálica corrugada galvanizada tipo MP 100 ou similar - E = 3,40 mm e D = 2,80 m
+M2554	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 2,70 mm e D = 1,50 m
+M2555	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 2,70 mm e D = 1,80 m
+M2556	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 2,70 mm e D = 1,90 m
+M2557	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 2,70 mm e D = 2,15 m
+M2558	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 2,70 mm e D = 2,30 m
+M2559	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 2,70 mm e D = 2,65 m
+M2560	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 2,70 mm e D = 3,05 m
+M2561	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 2,70 mm e D = 3,20 m
+M2562	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 2,70 mm e D = 3,40 m
+M2563	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 2,70 mm e D = 3,65 m
+M2564	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 2,70 mm e D = 3,80 m
+M2565	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 2,70 mm e D = 4,20 m
+M2566	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 2,70 mm e D = 4,60 m
+M2567	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 3,40 mm e D = 4,80 m
+M2568	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 3,40 mm e D = 5,00 m
+M2569	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 3,90 mm e D = 5,35 m
+M2570	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 3,90 mm e D = 5,70 m
+M2571	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 4,70 mm e D = 6,10 m
+M2572	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 6,40 mm e D = 6,50 m
+M2573	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 6,40 mm e D = 6,85 m
+M2574	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar - E = 6,40 mm e D = 7,25 m
+M2580	"Parafuso de cabeça sextavada em aço galvanizado com porca e arruela de pressão - D = 7,938 mm (5/16"")"
+M2585	Tirante de barra de aço - tensão de escoamento = 520 MPa, tensão de ruptura = 690 MPa e D = 25 mm
+M2586	Tirante de barra de aço - tensão de escoamento = 700 MPa, tensão de ruptura = 800 MPa e D = 19 mm
+M2587	Tirante de barra de aço - tensão de escoamento = 700 MPa, tensão de ruptura = 800 MPa e D = 22 mm
+M2588	Tirante de barra de aço - tensão de escoamento = 700 MPa, tensão de ruptura = 800 MPa e D = 25 mm
+M2589	Tirante de barra de aço - tensão de escoamento = 700 MPa, tensão de ruptura = 800 MPa e D = 32 mm
+M2590	Tirante de barra de aço - tensão de escoamento = 700 MPa, tensão de ruptura = 800 MPa e D = 36 mm
+M2591	Luva em aço para emenda de tirantes - D = 73 mm e C = 150 mm
+M2597	Concreto usinado - fck = 40 MPa (comercial)
+M2598	Concreto usinado - fck = 45 MPa (comercial)
+M2599	Concreto usinado - fck = 50 MPa (comercial)
+M2601	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 1.000 kN
+M2602	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 1.500 kN
+M2603	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 1.500 kN
+M2604	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 2.000 kN
+M2605	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 2.500 kN
+M2606	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 3.000 kN
+M2607	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 3.500 kN
+M2608	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 4.000 kN
+M2609	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 1.000 kN
+M2610	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 2.000 kN
+M2611	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 2.500 kN
+M2612	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 3.000 kN
+M2613	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 3.500 kN
+M2614	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 4.000 kN
+M2615	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 4.500 kN
+M2616	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 5.000 kN
+M2617	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 5.500 kN
+M2618	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 6.000 kN
+M2619	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 6.500 kN
+M2620	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 7.000 kN
+M2621	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 7.500 kN
+M2622	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 8.000 kN
+M2623	Grelha metálica para boca de lobo com capacidade de até 300 kN - C = 0,90 m e L = 0,30 m
+M2624	Grelha de piso em PVC para passagem de pedestres - C = 50 cm e L = 13 cm
+M2625	Marco em PVC para grelha de piso - L = 2,50 m
+M2626	Grelha de piso em PVC para passagem de veículos de até 3 t - C = 50 cm e L = 13 cm
+M2627	Grelha de piso em PVC para passagem de veículos de até 10 t - C = 50 cm e L = 13 cm
+M2628	Grelha de piso em PVC para passagem de pedestres - C = 50 cm e L = 20 cm
+M2629	Grelha de piso em PVC para passagem de veículos de até 3 t - C = 50 cm e L = 20 cm
+M2631	Grelha metálica para canaletas - C = 1,00 m e L = 0,10 m
+M2632	Grelha metálica para canaletas - C = 1,00 m e L = 0,15 m
+M2633	Porta-grelha metálica - C = 1,00 m e L = 0,15 m
+M2634	Grelha metálica para canaletas - C = 1,00 m e L = 0,20 m
+M2635	Porta-grelha metálica - C = 1,00 m e L = 0,20 m
+M2636	Porta-grelha metálica - C = 1,00 m e L = 0,10 m
+M2637	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 8.500 kN
+M2638	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 9.000 kN
+M2639	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 9.500 kN
+M2640	Aparelho de apoio metálico esférico fixo com 4 chumbadores e capacidade de 10.000 kN
+M2641	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 4.500 kN
+M2642	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 5.000 kN
+M2643	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 5.500 kN
+M2644	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 6.000 kN
+M2645	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 6.500 kN
+M2646	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 7.000 kN
+M2647	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 7.500 kN
+M2648	"Fincapino de ação direta e pino com furo - D = 6,35 mm (1/4"")"
+M2649	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 8.000 kN
+M2650	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 8.500 kN
+M2651	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 1,60 mm e D = 0,60 m
+M2652	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 1,60 mm e D = 0,70 m
+M2653	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 1,60 mm e D = 0,80 m
+M2654	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 1,60 mm e D = 0,90 m
+M2655	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 1,60 mm e D = 1,00 m
+M2656	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 1,60 mm e D = 1,10 m
+M2657	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 1,60 mm e D = 1,20 m
+M2658	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 1,60 mm e D = 1,30 m
+M2659	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 1,60 mm e D = 1,40 m
+M2660	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 1,60 mm e D = 1,50 m
+M2661	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 1,60 mm e D = 1,60 m
+M2662	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 1,60 mm e D = 1,70 m
+M2663	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 1,60 mm e D = 1,80 m
+M2664	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 2,00 mm e D = 1,90 m
+M2665	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 2,00 mm e D = 2,00 m
+M2666	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 2,00 mm e D = 2,10 m
+M2667	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 2,00 mm e D = 2,20 m
+M2668	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 2,00 mm e D = 2,30 m
+M2669	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 2,70 mm e D = 2,40 m
+M2670	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 3,40 mm e D = 2,50 m
+M2671	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 3,40 mm e D = 2,60 m
+M2672	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 3,40 mm e D = 2,70 m
+M2673	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 100 ou similar - E = 3,40 mm e D = 2,80 m
+M2674	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 2,70 mm e D = 1,50 m
+M2675	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 2,70 mm e D = 1,80 m
+M2676	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 2,70 mm e D = 1,90 m
+M2677	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 2,70 mm e D = 2,15 m
+M2678	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 2,70 mm e D = 2,30 m
+M2679	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 2,70 mm e D = 2,65 m
+M2680	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 2,70 mm e D = 3,05 m
+M2681	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 2,70 mm e D = 3,20 m
+M2682	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 2,70 mm e D = 3,40 m
+M2683	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 2,70 mm e D = 3,65 m
+M2684	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 2,70 mm e D = 3,80 m
+M2685	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 2,70 mm e D = 4,20 m
+M2686	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 2,70 mm e D = 4,60 m
+M2687	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 3,40 mm e D = 4,80 m
+M2688	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 3,40 mm e D = 5,00 m
+M2689	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 3,90 mm e D = 5,35 m
+M2690	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 3,90 mm e D = 5,70 m
+M2691	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 4,70 mm e D = 6,10 m
+M2692	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 6,40 mm e D = 6,50 m
+M2693	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 6,40 mm e D = 6,85 m
+M2694	Chapa múltipla metálica corrugada revestida em epóxi tipo MP 152 ou similar - E = 6,40 mm e D = 7,25 m
+M2695	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 9.000 kN
+M2696	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 9.500 kN
+M2697	Aparelho de apoio metálico esférico unidirecional com 4 chumbadores e capacidade de 10.000 kN
+M2698	"Fincapino de ação indireta e pino liso - D = 6,35 mm (1/4"")"
+M2700	Corpo de BSCC pré-moldado comercial - seção de 1,5 m x 1,5 m - tipo I
+M2701	Corpo de BSCC pré-moldado comercial - seção de 1,5 m x 1,5 m - tipo II
+M2702	Corpo de BSCC pré-moldado comercial - seção de 1,5 m x 1,5 m - tipo III
+M2703	Corpo de BSCC pré-moldado comercial - seção de 1,5 m x 1,5 m - tipo IV
+M2704	Corpo de BSCC pré-moldado comercial - seção de 1,5 m x 1,5 m - tipo V
+M2705	Corpo de BSCC pré-moldado comercial - seção de 1,5 m x 1,5 m - tipo VI
+M2706	Corpo de BSCC pré-moldado comercial - seção de 1,5 m x 1,5 m - tipo VII
+M2707	Corpo de BSCC pré-moldado comercial - seção de 2,0 m x 2,0 m - tipo I
+M2708	Corpo de BSCC pré-moldado comercial - seção de 2,0 m x 2,0 m - tipo II
+M2709	Corpo de BSCC pré-moldado comercial - seção de 2,0 m x 2,0 m - tipo III
+M2710	Corpo de BSCC pré-moldado comercial - seção de 2,0 m x 2,0 m - tipo IV
+M2711	Corpo de BSCC pré-moldado comercial - seção de 2,0 m x 2,0 m - tipo V
+M2712	Corpo de BSCC pré-moldado comercial - seção de 2,0 m x 2,0 m - tipo VI
+M2713	Corpo de BSCC pré-moldado comercial - seção de 2,0 m x 2,0 m - tipo VII
+M2714	Corpo de BSCC pré-moldado comercial - seção de 2,5 m x 2,5 m - tipo I
+M2715	Corpo de BSCC pré-moldado comercial - seção de 2,5 m x 2,5 m - tipo II
+M2716	Corpo de BSCC pré-moldado comercial - seção de 2,5 m x 2,5 m - tipo III
+M2717	Corpo de BSCC pré-moldado comercial - seção de 2,5 m x 2,5 m - tipo IV
+M2718	Corpo de BSCC pré-moldado comercial - seção de 2,5 m x 2,5 m - tipo V
+M2719	Corpo de BSCC pré-moldado comercial - seção de 2,5 m x 2,5 m - tipo VI
+M2720	Corpo de BSCC pré-moldado comercial - seção de 2,5 m x 2,5 m - tipo VII
+M2721	Corpo de BSCC pré-moldado comercial - seção de 3,0 m x 3,0 m - tipo I
+M2722	Corpo de BSCC pré-moldado comercial - seção de 3,0 m x 3,0 m - tipo II
+M2723	Corpo de BSCC pré-moldado comercial - seção de 3,0 m x 3,0 m - tipo III
+M2724	Corpo de BSCC pré-moldado comercial - seção de 3,0 m x 3,0 m - tipo IV
+M2725	Corpo de BSCC pré-moldado comercial - seção de 3,0 m x 3,0 m - tipo V
+M2726	Corpo de BSCC pré-moldado comercial - seção de 3,0 m x 3,0 m - tipo VI
+M2727	Corpo de BSCC pré-moldado comercial - seção de 3,0 m x 3,0 m - tipo VII
+M2728	Corpo de BSCC pré-moldado comercial - seção canal de 1,5 m x 1,5 m
+M2729	Corpo de BSCC pré-moldado comercial - seção canal de 2,0 m x 1,5 m
+M2730	Corpo de BSCC pré-moldado comercial - seção canal de 2,0 m x 2,0 m - tipo I
+M2731	Corpo de BSCC pré-moldado comercial - seção canal de 2,0 m x 2,0 m - tipo II
+M2732	Corpo de BSCC pré-moldado comercial - seção canal de 2,5 m x 1,5 m
+M2733	Corpo de BSCC pré-moldado comercial - seção canal de 2,5 m x 2,0 m - tipo I
+M2734	Corpo de BSCC pré-moldado comercial - seção canal de 2,5 m x 2,0 m - tipo II
+M2735	Corpo de BSCC pré-moldado comercial - seção canal de 3,0 m x 1,5 m
+M2736	Corpo de BSCC pré-moldado comercial - seção canal de 3,0 m x 2,0 m - tipo I
+M2737	Corpo de BSCC pré-moldado comercial - seção canal de 3,0 m x 2,0 m - tipo II
+M2738	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 1.000 kN
+M2739	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 1.500 kN
+M2740	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 2.000 kN
+M2741	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 2.500 kN
+M2742	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 3.000 kN
+M2743	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 3.500 kN
+M2744	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 4.000 kN
+M2745	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 4.500 kN
+M2746	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 5.000 kN
+M2747	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 5.500 kN
+M2748	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 6.000 kN
+M2749	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 6.500 kN
+M2750	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 7.000 kN
+M2751	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 7.500 kN
+M2752	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 8.000 kN
+M2753	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 8.500 kN
+M2754	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 9.000 kN
+M2755	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 9.500 kN
+M2756	Aparelho de apoio metálico esférico multidirecional com 4 chumbadores e capacidade de 10.000 kN
+M2757	Aparelho de apoio metálico elastomérico fixo com 4 chumbadores e capacidade de 700 kN
+M2758	Aparelho de apoio metálico elastomérico fixo com 4 chumbadores e capacidade de 1.500 kN
+M2759	Aparelho de apoio metálico elastomérico fixo com 4 chumbadores e capacidade de 2.500 kN
+M2760	Aparelho de apoio metálico elastomérico fixo com 4 chumbadores e capacidade de 4.000 kN
+M2761	Aparelho de apoio metálico elastomérico fixo com 4 chumbadores e capacidade de 5.500 kN
+M2762	Aparelho de apoio metálico elastomérico fixo com 4 chumbadores e capacidade de 7.500 kN
+M2763	Aparelho de apoio metálico elastomérico fixo com 4 chumbadores e capacidade de 10.000 kN
+M2764	Aparelho de apoio metálico elastomérico unidirecional com 4 chumbadores e capacidade de 700 kN
+M2765	Aparelho de apoio metálico elastomérico unidirecional com 4 chumbadores e capacidade de 1.500 kN
+M2766	Aparelho de apoio metálico elastomérico unidirecional com 4 chumbadores e capacidade de 2.500 kN
+M2767	Aparelho de apoio metálico elastomérico unidirecional com 4 chumbadores e capacidade de 4.000 kN
+M2768	Aparelho de apoio metálico elastomérico unidirecional com 4 chumbadores e capacidade de 5.500 kN
+M2769	Aparelho de apoio metálico elastomérico unidirecional com 4 chumbadores e capacidade de 7.500 kN
+M2770	Aparelho de apoio metálico elastomérico unidirecional com 4 chumbadores e capacidade de 10.000 kN
+M2771	Aparelho de apoio metálico elastomérico multidirecional com 4 chumbadores e capacidade de 700 kN
+M2772	Aparelho de apoio metálico elastomérico multidirecional com 4 chumbadores e capacidade de 1.500 kN
+M2773	Aparelho de apoio metálico elastomérico multidirecional com 4 chumbadores e capacidade de 2.500 kN
+M2774	Aparelho de apoio metálico elastomérico multidirecional com 4 chumbadores e capacidade de 4.000 kN
+M2775	Aparelho de apoio metálico elastomérico multidirecional com 4 chumbadores e capacidade de 5.500 kN
+M2776	Aparelho de apoio metálico elastomérico multidirecional com 4 chumbadores e capacidade de 7.500 kN
+M2777	Aparelho de apoio metálico elastomérico multidirecional com 4 chumbadores e capacidade de 10.000 kN
+M2780	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,7 mm e D = 1,2 m
+M2781	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,7 mm e D = 1,4 m
+M2782	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,7 mm e D = 1,6 m
+M2783	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,7 mm e D = 1,8 m
+M2784	Chapa metálica corrugada galvanizada para tunnel liner - E = 2,7 mm e D = 2,0 m
+M2785	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,4 mm e D = 2,2 m
+M2786	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,4 mm e D = 2,4 m
+M2787	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,4 mm e D = 2,6 m
+M2788	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,4 mm e D = 2,8 m
+M2789	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,4 mm e D = 3,0 m
+M2790	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,4 mm e D = 3,2 m
+M2791	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,9 mm e D = 3,4 m
+M2792	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,9 mm e D = 3,6 m
+M2793	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,9 mm e D = 3,8 m
+M2794	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,9 mm e D = 4,0 m
+M2795	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,9 mm e D = 4,2 m
+M2796	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,9 mm e D = 4,4 m
+M2797	Chapa metálica corrugada galvanizada para tunnel liner - E = 3,9 mm e D = 4,6 m
+M2798	Chapa metálica corrugada galvanizada para tunnel liner - E = 4,7 mm e D = 4,8 m
+M2799	Chapa metálica corrugada galvanizada para tunnel liner - E = 4,7 mm e D = 5,0 m
+M2800	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 2,7 mm e D = 1,2 m
+M2801	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 2,7 mm e D = 1,4 m
+M2802	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 2,7 mm e D = 1,6 m
+M2803	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 2,7 mm e D = 1,8 m
+M2804	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 2,7 mm e D = 2,0 m
+M2805	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 3,4 mm e D = 2,2 m
+M2806	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 3,4 mm e D = 2,4 m
+M2807	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 3,4 mm e D = 2,6 m
+M2808	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 3,4 mm e D = 2,8 m
+M2809	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 3,4 mm e D = 3,0 m
+M2810	Chapa metálica corrugada galvanizada revestida com epóxi para tunnel liner - E = 3,4 mm e D = 3,2 m
+M2811	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 2,70 mm, H = 1,40 m e vão = 1,95 m
+M2812	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 2,70 mm, H = 1,50 m e vão = 2,15 m
+M2813	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 2,70 mm, H = 1,60 m e vão = 2,30 m
+M2814	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 2,70 mm, H = 1,65 m e vão = 2,55 m
+M2815	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 2,70 mm, H = 1,85 m e vão = 2,70 m
+M2816	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 2,70 mm, H = 1,90 m e vão = 2,75 m
+M2817	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 2,70 mm, H = 2,00 m e vão = 3,00 m
+M2818	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 2,70 mm, H = 2,10 m e vão = 3,20 m
+M2819	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 2,70 mm, H = 2,15 m e vão = 3,35 m
+M2820	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 2,70 mm, H = 2,25 m e vão = 3,55 m
+M2821	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 2,70 mm, H = 2,35 m e vão = 3,70 m
+M2822	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 2,70 mm, H = 2,45 m e vão = 3,90 m
+M2823	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 2,70 mm, H = 2,55 m e vão = 4,00 m
+M2824	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 2,70 mm, H = 2,80 m e vão = 4,15 m
+M2825	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 2,70 mm, H = 2,90 m e vão = 4,40 m
+M2826	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 2,70 mm, H = 3,00 m e vão = 4,60 m
+M2827	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 3,40 mm, H = 3,05 m e vão = 4,80 m
+M2828	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 3,40 mm, H = 3,15 m e vão = 5,05 m
+M2829	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 3,40 mm, H = 3,25 m e vão = 5,25 m
+M2830	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 3,90 mm, H = 3,35 m e vão = 5,45 m
+M2831	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 3,90 mm, H = 3,40 m e vão = 5,60 m
+M2832	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 4,70 mm, H = 3,50 m e vão = 5,80 m
+M2833	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 4,70 mm, H = 3,55 m e vão = 5,90 m
+M2834	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 4,70 mm, H = 3,65 m e vão = 6,10 m
+M2835	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 4,70 mm, H = 3,65 m e vão = 6,25 m
+M2836	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 6,40 mm, H = 3,75 m e vão = 6,40 m
+M2837	Chapa múltipla metálica corrugada galvanizada tipo MP 152 lenticular ou similar - E = 6,40 mm, H = 3,85 m e vão = 6,60 m
+M2838	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem de gado - E = 2,70 mm, H = 2,25 m e vão = 2,20 m
+M2839	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem de gado - E = 2,70 mm, H = 3,10 m e vão = 2,90 m
+M2840	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 2,70 mm, H = 3,50 m e vão = 3,70 m
+M2841	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 2,70 mm, H = 3,60 m e vão = 3,90 m
+M2842	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 2,70 mm, H = 3,75 m e vão = 4,00 m
+M2843	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 2,70 mm, H = 3,90 m e vão = 4,20 m
+M2844	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 2,70 mm, H = 4,10 m e vão = 4,25 m
+M2845	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 2,70 mm, H = 4,25 m e vão = 4,40 m
+M2846	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 2,70 mm, H = 4,40 m e vão = 4,50 m
+M2847	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 3,40 mm, H = 4,50 m e vão = 4,70 m
+M2848	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 3,40 mm, H = 4,75 m e vão = 4,80 m
+M2849	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 3,40 mm, H = 4,85 m e vão = 5,00 m
+M2850	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 3,40 mm, H = 4,90 m e vão = 5,15 m
+M2851	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 3,40 mm, H = 5,00 m e vão = 5,25 m
+M2852	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 3,40 mm, H = 5,30 m e vão = 5,30 m
+M2853	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 3,90 mm, H = 5,25 m e vão = 5,65 m
+M2854	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 4,70 mm, H = 5,30 m e vão = 5,85 m
+M2855	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 4,70 mm, H = 5,45 m e vão = 6,00 m
+M2856	Chapa múltipla metálica corrugada galvanizada tipo MP 152 ou similar para passagem inferior - E = 4,70 mm, H = 5,50 m e vão = 6,25 m
+M2857	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 2,77 m e vão = 6,12 m
+M2858	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 3,68 m e vão = 6,30 m
+M2859	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 3,56 m e vão = 6,55 m
+M2860	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 4,42 m e vão = 6,96 m
+M2861	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 3,61 m e vão = 6,78 m
+M2862	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 4,27 m e vão = 6,99 m
+M2863	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 3,63 m e vão = 7,01 m
+M2864	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 4,52 m e vão = 7,42 m
+M2865	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 3,68 m e vão = 7,24 m
+M2866	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 4,19 m e vão = 7,47 m
+M2867	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 4,60 m e vão = 7,85 m
+M2868	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 3,99 m e vão = 7,67 m
+M2869	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 4,65 m e vão = 8,08 m
+M2870	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 4,04 m e vão = 7,90 m
+M2871	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 4,70 m e vão = 8,31 m
+M2872	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 4,11 m e vão = 8,36 m
+M2873	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 5,00 m e vão = 8,97 m
+M2874	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 4,39 m e vão = 8,59 m
+M2875	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 5,49 m e vão = 9,17 m
+M2876	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 4,70 m e vão = 9,22 m
+M2877	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 5,59 m e vão = 9,63 m
+M2878	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 4,75 m e vão = 9,45 m
+M2879	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 5,41 m e vão = 9,65 m
+M2880	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 6,07 m e vão = 9,86 m
+M2881	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 5,23 m e vão = 9,68 m
+M2882	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 6,12 m e vão = 10,08 m
+M2883	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 5,28 m e vão = 9,91 m
+M2884	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 6,17 m e vão = 10,31 m
+M2885	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 5,38 m e vão = 10,36 m
+M2886	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 6,05 m e vão = 10,54 m
+M2887	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 6,48 m e vão = 10,74 m
+M2888	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 4,70 mm, H = 7,12 m e vão = 11,35 m
+M2889	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 6,40 mm, H = 5,41 m e vão = 10,57 m
+M2890	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 6,40 mm, H = 6,10 m e vão = 10,77 m
+M2891	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 6,40 mm, H = 6,53 m e vão = 10,97 m
+M2892	Chapa múltipla metálica corrugada galvanizada de arco alto tipo MP 152S ou similar - E = 6,40 mm, H = 7,16 m e vão = 11,58 m
+M2893	Chapa múltipla metálica corrugada galvanizada tipo MP 152S ovoide ou similar - E = 4,70 mm, H = 7,82 m e vão = 7,21 m
+M2894	Chapa múltipla metálica corrugada galvanizada tipo MP 152S ovoide ou similar - E = 4,70 mm, H = 7,87 m e vão = 7,31 m
+M2895	Chapa múltipla metálica corrugada galvanizada tipo MP 152S ovoide ou similar - E = 4,70 mm, H = 7,90 m e vão = 7,77 m
+M2896	Chapa múltipla metálica corrugada galvanizada tipo MP 152S ovoide ou similar - E = 4,70 mm, H = 8,44 m e vão = 7,57 m
+M2897	Chapa múltipla metálica corrugada galvanizada tipo MP 152S ovoide ou similar - E = 4,70 mm, H = 8,23 m e vão = 8,36 m
+M2898	Chapa múltipla metálica corrugada galvanizada tipo MP 152S ovoide ou similar - E = 4,70 mm, H = 8,01 m e vão = 8,13 m
+M2899	Chapa múltipla metálica corrugada galvanizada tipo MP 152S ovoide ou similar - E = 4,70 mm, H = 8,48 m e vão = 8,56 m
+M2900	Chapa múltipla metálica corrugada galvanizada tipo MP 152S ovoide ou similar - E = 4,70 mm, H = 9,32 m e vão = 8,71 m
+M2901	Chapa múltipla metálica corrugada galvanizada tipo MP 152S ovoide ou similar - E = 4,70 mm, H = 9,04 m e vão = 9,15 m
+M2902	Chapa múltipla metálica corrugada galvanizada tipo MP 152S ovoide ou similar - E = 4,70 mm, H = 9,50 m e vão = 9,15 m
+M2908	Terminal absorvedor de energia de abertura com nível de contenção TL3 para defensa metálica
+M2979	Chumbador em aço CA 25
+M3089	Arame liso em aço galvanizado - D = 1,24 mm (18 BWG)
+M3091	Porca sextavada em aço para ancoragem de tirantes - D = 38 mm e C = 55 mm
+M3093	Tela de poliamida - malha de 60 fios/cm
+M3094	Tirante de barra de aço - tensão de escoamento = 520 MPa, tensão de ruptura = 690 MPa e D = 32 mm
+M3095	Válvula manchete - D = 20 mm
+M3126	Barra chata em aço galvanizado
+M3127	Luva para bainha metálica - D = 30 mm
+M3128	Luva para bainha metálica - D = 35 mm
+M3129	Luva para bainha metálica - D = 40 mm
+M3130	Luva para bainha metálica - D = 45 mm
+M3131	Luva para bainha metálica - D = 50 mm
+M3132	Luva para bainha metálica - D = 55 mm
+M3133	Luva para bainha metálica - D = 60 mm
+M3134	Luva para bainha metálica - D = 65 mm
+M3135	Luva para bainha metálica - D = 70 mm
+M3136	Luva para bainha metálica - D = 75 mm
+M3137	Luva para bainha metálica - D = 80 mm
+M3138	Luva para bainha metálica - D = 85 mm
+M3139	Luva para bainha metálica - D = 90 mm
+M3140	Luva para bainha metálica - D = 95 mm
+M3141	Luva para bainha metálica - D = 100 mm
+M3142	Luva para bainha metálica - D = 110 mm
+M3143	Luva para bainha metálica - D = 120 mm
+M3144	Luva para bainha metálica - D = 130 mm
+M3145	Luva para bainha metálica ovalizada de 19 x 36 mm
+M3146	Luva para bainha metálica ovalizada de 19 x 48 mm
+M3147	Luva para bainha metálica ovalizada de 19 x 62 mm
+M3148	Luva para bainha metálica ovalizada de 22 x 32 mm
+M3149	Luva para bainha metálica ovalizada de 22 x 55 mm
+M3150	Luva para bainha metálica ovalizada de 22 x 73 mm
+M3153	Tinta em pó à base de resina poliéster
+M3170	Apoio de neoprene não fretado - C = 100 mm, L = 100 mm e E = 20 mm
+M3171	"Porca sextavada em aço galvanizado para parafuso - D = 9,525 mm (3/8"")"
+M3172	Porca sextavada em aço galvanizado para parafuso - D = 12 mm (M12)
+M3173	Parafuso de cabeça sextavada em aço galvanizado, classe 8.8 - D = 12 mm (M12) e C = 30 mm
+M3174	Ligação tipo barra chata em aço galvanizado para contenção - L = 45 mm e E = 4 mm
+M3175	Conector sintético para fita polimérica - 70 kN - tipo loop
+M3176	Fita polimérica para solo reforçado - resistência nominal de 50 kN - L = 50mm
+M3177	Fita metálica SAE 1010/1020 para solo reforçado - L = 50 mm e E = 4 mm
+M3178	Material para aterro reforçado com fitas metálicas
+M3179	Tubo PEAD PE 100 PN 5 para estais - D = 140 mm
+M3180	Tubo PEAD PE 100 PN 5 para estais - D = 160 mm
+M3181	Tubo PEAD PE 100 PN 5 para estais - D = 180 mm
+M3182	Tubo PEAD PE 100 PN 5 para estais - D = 200 mm
+M3183	Tubo PEAD PE 100 PN 5 para estais - D = 225 mm
+M3184	Tubo PEAD PE 100 PN 5 para estais - D = 250 mm
+M3185	Tubo PEAD PE 100 PN 5 para estais - D = 280 mm
+M3186	Tubo PEAD PE 100 PN 5 para estais - D = 315 mm
+M3187	Tubo antivandalismo em aço galvanizado para estais de 12 cordoalhas - D = 15,7 mm
+M3188	Tubo antivandalismo em aço galvanizado para estais de 19 cordoalhas - D = 15,7 mm
+M3189	Tubo antivandalismo em aço galvanizado para estais de 22 cordoalhas - D = 15,7 mm
+M3190	Tubo antivandalismo em aço galvanizado para estais de 31 cordoalhas - D = 15,7 mm
+M3191	Tubo antivandalismo em aço galvanizado para estais de 37 cordoalhas - D = 15,7 mm
+M3192	Tubo antivandalismo em aço galvanizado para estais de 43 cordoalhas - D = 15,7 mm
+M3193	Tubo antivandalismo em aço galvanizado para estais de 55 cordoalhas - D = 15,7 mm
+M3194	Tubo antivandalismo em aço galvanizado para estais de 61 cordoalhas - D = 15,7 mm
+M3195	Tubo antivandalismo em aço galvanizado para estais de 73 cordoalhas - D = 15,7 mm
+M3196	Tubo antivandalismo em aço galvanizado para estais de 85 cordoalhas - D = 15,7 mm
+M3197	Tubo antivandalismo em aço galvanizado para estais de 91 cordoalhas - D = 15,7 mm
+M3198	Tubo fôrma lado fixo em aço galvanizado para estais de 12 cordoalhas - D = 15,7 mm
+M3199	Tubo fôrma lado fixo em aço galvanizado para estais de 19 cordoalhas - D = 15,7 mm
+M3200	Tubo fôrma lado fixo em aço galvanizado para estais de 22 cordoalhas - D = 15,7 mm
+M3201	Tubo fôrma lado fixo em aço galvanizado para estais de 31 cordoalhas - D = 15,7 mm
+M3202	Tubo fôrma lado fixo em aço galvanizado para estais de 37 cordoalhas - D = 15,7 mm
+M3203	Tubo fôrma lado fixo em aço galvanizado para estais de 43 cordoalhas - D = 15,7 mm
+M3204	Tubo fôrma lado fixo em aço galvanizado para estais de 55 cordoalhas - D = 15,7 mm
+M3205	Tubo fôrma lado fixo em aço galvanizado para estais de 61 cordoalhas - D = 15,7 mm
+M3206	Tubo fôrma lado fixo em aço galvanizado para estais de 73 cordoalhas - D = 15,7 mm
+M3207	Tubo fôrma lado fixo em aço galvanizado para estais de 85 cordoalhas - D = 15,7 mm
+M3208	Tubo fôrma lado fixo em aço galvanizado para estais de 91 cordoalhas - D = 15,7 mm
+M3209	Tubo fôrma lado regulável em aço galvanizado para estais de 12 cordoalhas - D = 15,7 mm
+M3210	Tubo fôrma lado regulável em aço galvanizado para estais de 19 cordoalhas - D = 15,7 mm
+M3211	Tubo fôrma lado regulável em aço galvanizado para estais de 22 cordoalhas - D = 15,7 mm
+M3212	Tubo fôrma lado regulável em aço galvanizado para estais de 31 cordoalhas - D = 15,7 mm
+M3213	Tubo fôrma lado regulável em aço galvanizado para estais de 37 cordoalhas - D = 15,7 mm
+M3214	Tubo fôrma lado regulável em aço galvanizado para estais de 43 cordoalhas - D = 15,7 mm
+M3215	Tubo fôrma lado regulável em aço galvanizado para estais de 55 cordoalhas - D = 15,7 mm
+M3216	Tubo fôrma lado regulável em aço galvanizado para estais de 61 cordoalhas - D = 15,7 mm
+M3217	Tubo fôrma lado regulável em aço galvanizado para estais de 73 cordoalhas - D = 15,7 mm
+M3218	Tubo fôrma lado regulável em aço galvanizado para estais de 85 cordoalhas - D = 15,7 mm
+M3219	Tubo fôrma lado regulável em aço galvanizado para estais de 91 cordoalhas - D = 15,7 mm
+M3220	"Coroa de botões esféricos - Ring bit - D = 104 mm (4 3/32"")"
+M3225	Película retrorrefletiva tipo III + SI (sinal impresso com película de sobreposição tipo V)
+M3227	"Tubo de revestimento em aço-carbono schedule 40 - DN = 101,6 mm (4"")"
+M3228	Cimento asfáltico de petróleo com borracha - CAP 50/70 com 15% de borracha de pneu
+M3229	Película retrorrefletiva tipo I + SI (sinal impresso com película de sobreposição tipo V)
+M3230	Chapa de poliéster reforçada com fibra de vidro - E = 2,0 mm
+M3231	Chapa de alumínio composto (ACM) - E = 3,0 mm
+M3232	Película retrorrefletiva tipo X + SI (sinal impresso com película de sobreposição tipo V)
+M3233	Fita adesiva estrutural dupla-face - E = 2 mm e L = 25 mm
+M3235	Película retrorrefletiva tipo I
+M3236	Película retrorrefletiva tipo III + SI
+M3237	Película retrorrefletiva tipo III
+M3238	Película não retrorrefletiva tipo IV
+M3239	Película retrorrefletiva tipo X
+M3240	Duto flexível de ventilação de poliéster aluminizado sem isolamento - D = 200 mm
+M3241	Cabo de cobre flexível antichama isolado em HEPR - tensão de 0,6/1,0 kV e seção de 2 x 6 mm²
+M3242	Cabo de cobre flexível antichama isolado em HEPR - tensão de 0,6/1,0 kV e seção de 4 x 6 mm²
+M3245	Tinta plástica à base de resina metacrílica aplicada a frio por aspersão (spray)
+M3270	Ancoragem fixa para estais de 12 cordoalhas - D = 15,7 mm
+M3271	Ancoragem fixa para estais de 22 cordoalhas - D = 15,7 mm
+M3272	Ancoragem fixa para estais de 43 cordoalhas - D = 15,7 mm
+M3273	Ancoragem fixa para estais de 85 cordoalhas - D = 15,7 mm
+M3274	Ancoragem regulável para estais de 12 cordoalhas - D = 15,7 mm
+M3275	Ancoragem regulável para estais de 22 cordoalhas - D = 15,7 mm
+M3276	Ancoragem regulável para estais de 43 cordoalhas - D = 15,7 mm
+M3277	Ancoragem regulável para estais de 85 cordoalhas - D = 15,7 mm
+M3278	Tubo PEAD PE 100 PN 5 para estais - D = 110 mm
+M3279	"Arruela lisa em aço zincado branco para parafuso - D = 9,525 mm (3/8"")"
+M3280	Viga de madeira - E = 5 cm e L = 11 cm
+M3353	Purgador plástico
+M3360	Chumbador de expansão controlada por torque em aço zincado para concreto - D = 8,0 mm
+M3361	"Corrente de elo soldado em aço SAE 1010/1020 com acabamento polido - E = 25,00 mm (1"")"
+M3362	"Corrente de elo soldado em aço SAE 1010/1020 com acabamento polido - E = 12,50 mm (1/2"")"
+M3363	"Corrente de elo soldado em aço SAE 1010/1020 com acabamento polido - E = 19,00 mm (3/4"")"
+M3364	Lanterna de sinalização náutica com acessórios de fixação - alcance 2 mn
+M3365	Lanterna de sinalização náutica com acessórios de fixação - alcance 3 mn
+M3366	Lanterna de sinalização náutica com acessórios de fixação - alcance 4 mn
+M3367	Lanterna de sinalização náutica com acessórios de fixação - alcance 6 mn
+M3368	Lanterna de sinalização náutica com acessórios de fixação - alcance 8 mn
+M3369	"Manilha âncora em aço forjado com porca e cupilha - DN = 16,0 mm (5/8"")"
+M3370	"Manilha reta em aço forjado com porca e cupilha - DN = 38,1 mm (1 1/2"")"
+M3371	"Manilha reta em aço forjado com porca e cupilha - DN = 25,4 mm (1"")"
+M3372	Suporte polimérico ecológico maciço colapsível para placa de sinalização - seção de 10 x 10 cm
+M3501	Placa de ancoragem para tirante de barra de aço - E = 12,7 mm e seção de 160 x 160 mm
+M3502	Mistura betuminosa
+M3503	Material de base
+M3504	Concreto
+M3505	Material demolido - concreto simples
+M3506	Material demolido - madeira
+M3507	Revestimento asfáltico
+M3508	Camada granular (base ou sub-base)
+M3509	Material demolido - remendo profundo
+M3510	Material demolido - alvenaria
+M3511	Acessórios e materiais metálicos
+M3512	Material demolido - concreto armado
+M3513	Material de 3ª categoria
+M3514	Solo
+M3515	Grãos, agregados e solos derramados na pista
+M3516	Veículos de pequeno porte incendiados em rodovia
+M3518	Tinta à base de resina epóxi bicomponente
+M3519	Tinta à base de resina epóxi poliamida bicomponente para fundo preparador de pintura
+M3520	Tinta anticorrosiva à base de resina epóxi poliamida bicomponente
+M3521	Guincho manual com capacidade de tração de 100 kN com cabo de aço
+M3522	Guincho manual com capacidade de tração de 200 kN com cabo de aço
+M3523	Pneu reaproveitado
+M3524	"Sapatilha em aço inox - D = 13 mm (1/2"")"
+M3525	Molinete manual com capacidade de tração de 70 kN
+M3526	Ânodo de sacrifício em liga de zinco - peso = 20 kg
+M3527	"Cabo de aço - D = 42,00 mm (1 5/8"")"
+M3528	Terminal soquete fechado em aço galvanizado compatível com cabo de aço de D = 42 mm
+M3529	"Manilha reta em aço forjado com porca e cupilha - D = 57,2 mm (2 1/4"")"
+M3530	Tubo mecânico em aço-carbono
+M3718	Material combustível removido
+M3719	Blocos de rocha ou matacões
+M3720	Material asfáltico removido
+M3721	Estrutura de pórtico metálico removida
+M3722	Estrutura de semipórtico duplo metálico removida
+M3723	Estrutura de semipórtico metálico removida
+M3727	"Mangueira para hidrojateamento com pressão de trabalho de até 17,5 MPa (2.538 psi) - D = 25 mm (1"")"
+M3728	"Mangueira para sistema de sucção a vácuo com vazão de entrada de até 3,6 m³/h (60 l/min) - D = 72,5 mm (3"")"
+M3729	Detritos removidos de bueiros
+M3730	Material triturado - galhos e troncos
+M3772	Canal monobloco com corpo e grelha em concreto polímero com efeito autolimpante - carga de controle de 400 kN - C = 100,0 cm, L = 15,0 cm e H = 23,0 cm
+M3773	Canal monobloco com corpo e grelha em concreto polímero com efeito autolimpante - carga de controle de 400 kN - C = 100,0 cm, L = 25,0 cm e H = 32,0 cm
+M3774	Canal monobloco com corpo e grelha em concreto polímero com efeito autolimpante - carga de controle de 900 kN - C = 100,0 cm, L = 16,0 cm e H = 26,5 cm
+M3775	Canal monobloco com corpo e grelha em concreto polímero com efeito autolimpante - carga de controle de 900 kN - C = 100,0 cm, L = 21,0 cm e H = 28,0 cm
+M3776	Canal monobloco com corpo e grelha em concreto polímero com efeito autolimpante - carga de controle de 900 kN - C = 100,0 cm, L = 21,0 cm e H = 38,0 cm
+M3777	Canal monobloco com corpo e grelha em concreto polímero com efeito autolimpante - carga de controle de 900 kN - C = 100,0 cm, L = 21,0 cm e H = 48,0 cm
+M3778	Canal monobloco com corpo e grelha em concreto polímero com efeito autolimpante - carga de controle de 900 kN - C = 100,0 cm, L = 26,0 cm e H = 33,0 cm
+M3779	Canal monobloco com corpo e grelha em concreto polímero com efeito autolimpante - carga de controle de 900 kN - C = 100,0 cm, L = 26,0 cm e H = 53,0 cm
+M3780	Canal monobloco com corpo e grelha em concreto polímero com efeito autolimpante - carga de controle de 900 kN - C = 200,0 cm, L = 40,0 cm e H = 59,5 cm
+M3781	Canal em polietileno e polipropileno com efeito autolimpante e grelha de encaixe em poliamida reforçada - carga de controle de 250 kN - C = 100,0 cm, L = 16,0 cm e H = 12,2 cm
+M3782	Canal em polietileno e polipropileno com efeito autolimpante e grelha de encaixe em poliamida reforçada - carga de controle de 250 kN - C = 100,0 cm, L = 16,0 cm e H = 17,2 cm
+M3783	Canal em polietileno e polipropileno com efeito autolimpante e grelha de encaixe em poliamida reforçada - carga de controle de 250 kN - C = 100,0 cm, L = 16,0 cm e H = 5,5 cm
+M3784	Canal em polietileno e polipropileno com efeito autolimpante e grelha de encaixe em ferro fundido dúctil - carga de controle de 400 kN - C = 100,0 cm, L = 14,7 cm e H = 15,7 cm
+M3785	Canal em polietileno e polipropileno com efeito autolimpante e grelha de encaixe em ferro fundido dúctil - carga de controle de 400 kN - C = 100,0 cm, L = 24,7 cm e H = 20,8 cm
+M3786	Canal em polietileno e polipropileno com efeito autolimpante e grelha de encaixe em ferro fundido dúctil - carga de controle de 400 kN - C = 100,0 cm, L = 34,9 cm e H = 25,8 cm
+M3787	Canal em polietileno e polipropileno com efeito autolimpante e grelha de encaixe em ferro fundido dúctil - carga de controle de 600 kN - C = 100,0 cm, L = 16,0 cm e H = 12,2 cm
+M3788	Canal em polietileno e polipropileno com efeito autolimpante e grelha de encaixe em ferro fundido dúctil - carga de controle de 600 kN - C = 100,0 cm, L = 21,2 cm e H = 18,0 cm
+M3789	Canal em polietileno e polipropileno com efeito autolimpante e grelha de encaixe em ferro fundido dúctil - carga de controle de 600 kN - C = 100,0 cm, L = 26,2 cm e H = 17,2 cm
+M3790	Canal em polietileno e polipropileno com efeito autolimpante e abertura de captação em ferro fundido dúctil - carga de controle de 900 kN - C = 100,0 cm, L = 21,0 cm e H = 57,9 cm
+M3791	Canal em polietileno e polipropileno com efeito autolimpante e abertura de captação em ferro fundido dúctil - carga de controle de 900 kN - C = 100,0 cm, L = 25,2 cm e H = 57,8 cm
+M3792	Canal em polietileno e polipropileno com efeito autolimpante e abertura de captação em ferro fundido dúctil - carga de controle de 900 kN - C = 100,0 cm, L = 42,0 cm e H = 95,0 cm
+M3793	Canal em polietileno e polipropileno com efeito autolimpante e abertura de captação em ferro fundido dúctil - carga de controle de 900 kN - C = 114,2 cm, L = 78,0 cm e H = 106,0 cm
+M3795	Custo equivalente da construção civil
+M3801	Animais de grande porte mortos em rodovia
+M3802	Animais de pequeno porte mortos em rodovia
+M3803	Emborrachados de pneus espalhados em rodovia
+M3804	Espécimes arbóreos de até 20 m tombados na pista
+M3805	Espécimes arbóreos de 20 a 40 m tombados na pista
+M3806	Sucatas derramadas em rodovia
+M3807	Veículos de grande porte incendiados em rodovia
+M3808	Veículos de médio porte incendiados em rodovia
+M3809	Veículos de grande porte tombados em rodovia
+M3810	Veículos de médio porte tombados em rodovia
+M3811	Veículos de pequeno porte tombados em rodovia
+M3813	Vidros, caixas e engradados derramados na pista
+M3821	Tacha refletiva em plástico injetado bidirecional com um pino - tipo I
+M3822	Tacha refletiva em plástico injetado bidirecional com um pino - tipo II
+M3823	Tacha refletiva em plástico injetado bidirecional com um pino - tipo III
+M3824	Tacha refletiva em plástico injetado bidirecional com um pino - tipo IV
+M3825	Tacha refletiva em plástico injetado bidirecional sem pino - tipo I
+M3826	Tacha refletiva em plástico injetado bidirecional sem pino - tipo II
+M3827	Tacha refletiva em plástico injetado bidirecional sem pino - tipo III
+M3828	Tacha refletiva em plástico injetado bidirecional sem pino - tipo IV
+M3829	Tacha refletiva em plástico injetado monodirecional com um pino - tipo I
+M3830	Tacha refletiva em plástico injetado monodirecional com um pino - tipo II
+M3831	Tacha refletiva em plástico injetado monodirecional com um pino - tipo III
+M3832	Tacha refletiva em plástico injetado monodirecional com um pino - tipo IV
+M3833	Tacha refletiva em plástico injetado monodirecional sem pino - tipo I
+M3834	Tacha refletiva em plástico injetado monodirecional sem pino - tipo II
+M3835	Tacha refletiva em plástico injetado monodirecional sem pino - tipo III
+M3836	Tacha refletiva em plástico injetado monodirecional sem pino - tipo IV
+M3837	Tacha refletiva em resina sintética bidirecional com um pino - tipo I
+M3838	Tacha refletiva em resina sintética bidirecional com um pino - tipo II
+M3839	Tacha refletiva em resina sintética bidirecional com um pino - tipo III
+M3840	Tacha refletiva em resina sintética bidirecional com um pino - tipo IV
+M3841	Tacha refletiva em resina sintética bidirecional sem pino - tipo I
+M3842	Tacha refletiva em resina sintética bidirecional sem pino - tipo II
+M3843	Tacha refletiva em resina sintética bidirecional sem pino - tipo III
+M3844	Tacha refletiva em resina sintética bidirecional sem pino - tipo IV
+M3845	Tacha refletiva em resina sintética monodirecional com um pino - tipo I
+M3846	Tacha refletiva em resina sintética monodirecional com um pino - tipo II
+M3847	Tacha refletiva em resina sintética monodirecional com um pino - tipo III
+M3848	Tacha refletiva em resina sintética monodirecional com um pino - tipo IV
+M3851	Tacha refletiva em resina sintética monodirecional sem pino - tipo I
+M3852	Tacha refletiva em resina sintética monodirecional sem pino - tipo II
+M3853	Tacha refletiva em resina sintética monodirecional sem pino - tipo III
+M3854	Tacha refletiva em resina sintética monodirecional sem pino - tipo IV
+M3855	Tacha refletiva metálica bidirecional com dois pinos - tipo II
+M3856	Tacha refletiva metálica bidirecional com dois pinos - tipo III
+M3857	Tacha refletiva metálica bidirecional com dois pinos - tipo IV
+M3858	Tacha refletiva metálica bidirecional com um pino - tipo II
+M3859	Tacha refletiva metálica bidirecional com um pino - tipo III
+M3860	Tacha refletiva metálica bidirecional com um pino - tipo IV
+M3861	Tacha refletiva metálica monodirecional com dois pinos - tipo II
+M3862	Tacha refletiva metálica monodirecional com dois pinos - tipo III
+M3863	Tacha refletiva metálica monodirecional com dois pinos - tipo IV
+M3864	Tacha refletiva metálica monodirecional com um pino - tipo II
+M3865	Tacha refletiva metálica monodirecional com um pino - tipo III
+M3866	Tacha refletiva metálica monodirecional com um pino - tipo IV
+M3867	Tachão refletivo em plástico injetado bidirecional
+M3868	Tachão refletivo em plástico injetado monodirecional
+M3869	Tachão refletivo em resina sintética bidirecional
+M3870	Tachão refletivo em resina sintética monodirecional
+M3900	Emulsão asfáltica com polímero - RR-1C-E
+M3901	Reservatório metálico tipo taça - capacidade de 5.000 l
+M3902	Reservatório metálico tipo taça - capacidade de 10.000 l
+M3903	Reservatório metálico tipo taça - capacidade de 20.000 l
+M3904	Reservatório metálico tipo taça - capacidade de 30.000 l
+M3905	AMV tipo TR37, abertura 1:8, bitola métrica
+M3906	AMV tipo TR37, abertura 1:10, bitola métrica
+M3907	AMV tipo TR37, abertura 1:12, bitola métrica
+M3908	AMV tipo TR37, abertura 1:14, bitola métrica
+M3909	Bico para corte a plasma manual - 65A
+M3910	Bico para corte a plasma manual - 45A
+M3911	Bocal para corte a plasma manual - 45A/65A
+M3912	Capa de retenção para corte a plasma manual - 45A/65A
+M3913	Eletrodo para corte a plasma manual - 45A/65A
+M3914	Distribuidor de gás para corte a plasma manual - 45A/65A
+M3915	"Parafuso de cabeça sextavada em aço inox - D = 12,7 mm (1/2"") e C = 38,1 mm (1.1/2"")"
+M3916	"Porca sextavada em aço inox para parafuso - D = 12,7 mm (1/2"")"
+M3917	"Arruela lisa em aço inox - D = 12,7 mm (1/2"")"
+M3918	Disco de corte com 80 dentes multimaterial - D = 250 mm
+M3919	Lixa d'água Nº 360
+M3920	Diluente para tinta epóxi bicomponente ou tricomponente
+M3921	Tinta à base de resina epóxi óxido de ferro
+M3922	Diluente para esmalte poliuretano de dois componentes
+M3923	Tinta esmalte poliuretano bicomponente
+M3924	Catalisador para tinta fosfatizante
+M3925	Tinta fosfatizante para fundo preparador de pintura
+M3926	"Luva em aço galvanizado com rosca BSP classe leve - D = 12,5 mm (1/2"")"
+M3927	"Plug tipo bujão em aço galvanizado com rosca BSP - D = 15 mm (1/2"")"
+M3928	"Tubo em aço-carbono - E = 3,35 mm e D = 80 mm (3"")"
+M3929	"Tubo em aço-carbono - E = 3,00 mm e D = 150 mm (6"")"
+M3931	Cantoneira em alumínio de abas iguais - L = 38,1 mm e E = 4,76 mm
+M3932	Parafuso de cabeça sextavada em aço inox - D = 8 mm (M8) e C = 20 mm
+M3933	Porca sextavada em aço inox para parafuso - D = 8 mm (M8)
+M3934	Arruela lisa em aço inox para parafuso - D = 8,4 mm (M8)
+M3935	Arruela de pressão em aço inox para parafuso - D = 8,1 mm (M8)
+M3936	"Parafuso de cabeça sextavada em aço inox - D = 12,7 mm (1/2"") e C = 19,05 mm (3/4"")"
+M3939	"Barra redonda em aço SAE 1020 - D = 25,4 mm (1"")"
+M3940	Cunha metálica para protensão de fios - D = 6,0 mm
+M3941	Porta-cunha metálica fechada para protensão de fios - D = 6,0 mm
+M3942	Porta-cunha metálica aberta para protensão de fios - D = 6,0 mm
+M3943	Lona de laminado de PVC reforçado com poliéster
+M3944	Espuma expansiva de poliuretano
+M3945	Argamassa polimérica bicomponente para impermeabilização
+M3947	Tubo em aço - E = 3,00 mm e seção de 40 x 40 mm
+M3949	Desmoldante para fôrmas metálicas
+M3950	Airbag marítimo de lançamento de embarcação - C = 20,0 m e D = 1,5 m
+M4413	Arame E70S6 para solda MIG/MAG - D = 0,9 mm
