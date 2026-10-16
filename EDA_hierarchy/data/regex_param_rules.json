@@ -1,0 +1,148 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-02-23T00:58:24Z",
+  "notes": [
+    "Schema: parametros -> categoria -> parametro -> regras (r1, r2...).",
+    "Cada regra é uma string regex (sem listas).",
+    "Normalização/posprocessamento (frações, canonicalização de unidade) fica fora deste JSON."
+  ],
+  "parametros": {
+    "dimensional": {
+      "comprimento": {
+        "r1_metricos": "(?<!\\w)\\*?(\\d+(?:[\\.,]\\d+)?)\\*?(?:\\s?)(mm|mil[ií]metro(?:s)?|cm|cent[ií]metro(?:s)?|m|metro(?:s)?)(?!\\w)",
+        "r2_polegadas": "(?<!\\w)\\*?(\\d+(?:[\\.,]\\d+)?|(?:\\d+\\s+)?\\d+\\s*[/\\u2044]\\s*\\d+|¾|½|¼|⅛|⅜|⅝|⅞)\\*?(?:\\s?)(\\\"|pol\\b|pol\\.|polegada(?:s)?)(?!\\w)"
+      },
+      "espessura": {
+        "r1_contextual": "(?:esp(?:essura)?\\s*[:=]?\\s*)\\*?(\\d+(?:[\\.,]\\d+)?)\\*?(?:\\s?)(mm|cm|m|\\\"|pol\\b|pol\\.|polegada(?:s)?)"
+      },
+      "area": {
+        "r1": "(?<!\\w)\\*?(\\d+(?:[\\.,]\\d+)?)\\*?(?:\\s?)(mm2|mm²|cm2|cm²|m2|m²)(?!\\w)"
+      },
+      "volume": {
+        "r1": "(?<!\\w)\\*?(\\d+(?:[\\.,]\\d+)?)\\*?(?:\\s?)(mm3|mm³|cm3|cm³|m3|m³)(?!\\w)"
+      },
+      "diametro": {
+        "r1_simbolo": "(?:ø)\\s?\\*?(\\d+(?:[\\.,]\\d+)?)\\*?(?:\\s?)(mm|cm|m)?",
+        "r2_dn": "(?<!\\w)dn(?:\\/di)?\\s?\\*?(\\d+(?:[\\.,]\\d+)?)\\*?(?:\\s?)(mm)?(?!\\w)",
+        "r3_polegadas": "(?<!\\w)\\*?(\\d+(?:[\\.,]\\d+)?|(?:\\d+\\s+)?\\d+\\s*[/\\u2044]\\s*\\d+|¾|½|¼|⅛|⅜|⅝|⅞)\\*?(?:\\s?)(\\\"|pol\\b|pol\\.|polegada(?:s)?)(?!\\w)"
+      },
+      "raio": {
+        "r1": "(?:\\br\\b|raio)\\s*[:=]?\\s?(\\d+(?:[\\.,]\\d+)?)(?:\\s?)(mm|cm|m)?"
+      },
+      "capacidade": {
+        "r1_litros": "(?<!\\w)\\*?(\\d+(?:[\\.,]\\d+)*)\\*?(?:\\s?)(l|litro(?:s)?|ml)(?!\\w)"
+      },
+      "multidimensional_2d": {
+        "r1_metricos": "(?<!\\w)\\*?(\\d+(?:[\\.,]\\d+)?)\\*?(?:mm|cm|m)?\\s?[x×]\\s?\\*?(\\d+(?:[\\.,]\\d+)?)\\*?(?:\\s?)(mm|cm|m)(?!\\w)",
+        "r2_misto_polegada_metrico": "(?<!\\w)\\*?(\\d+(?:[\\.,]\\d+)?|(?:\\d+\\s+)?\\d+\\s*[/\\u2044]\\s*\\d+|¾|½|¼|⅛|⅜|⅝|⅞)\\*?(?:\\s?)(\\\"|pol\\b|pol\\.|polegada(?:s)?)\\s?[x×]\\s?\\*?(\\d+(?:[\\.,]\\d+)?)\\*?(mm|cm|m)(?!\\w)"
+      },
+      "multidimensional_3d": {
+        "r1_metricos": "(?<!\\w)\\*?(\\d+(?:[\\.,]\\d+)?)\\*?(mm|cm|m)?\\s?[x×]\\s?\\*?(\\d+(?:[\\.,]\\d+)?)\\*?(mm|cm|m)?\\s?[x×]\\s?\\*?(\\d+(?:[\\.,]\\d+)?)\\*?(mm|cm|m)?(?:\\s?)(mm|cm|m)?(?!\\w)"
+      },
+      "bitola_awg": {
+        "r1": "(?<!\\w)(\\d+(?:\\/\\d+)?)(?:\\s?)(awg|mcm)(?!\\w)"
+      }
+    },
+    "massa": {
+      "peso": {
+        "r1": "(?<!\\w)\\*?(\\d+(?:[\\.,]\\d+)?)\\*?(?:\\s?)(kg|g|mg|t)(?!\\w)"
+      }
+    },
+    "eletrico": {
+      "tensao": {
+        "r1": "(?<!\\w)(\\d+(?:[\\.,]\\d+)?(?:\\/\\d+(?:[\\.,]\\d+)?)?)(?:\\s?)(v|kv)(?!\\w)",
+        "r2_bivolt": "(?<!\\w)bivolt(?!\\w)",
+        "r3_fases_polos": "(?<!\\w)(monof(?:a|\\u00e1)sico|bif(?:a|\\u00e1)sico|trif(?:a|\\u00e1)sico|monopolar|bipolar|tripolar)(?!\\w)"
+      },
+      "corrente": {
+        "r1": "(?<!\\w)(\\d+(?:[\\.,]\\d+)?)(?:\\s?)(a|ma)(?!\\w)"
+      },
+      "potencia": {
+        "r1": "(?<!\\w)\\*?(\\d+(?:[\\.,]\\d+)?)\\*?(?:\\s?)(w|kw|cv|kva|hp)(?!\\w)"
+      },
+      "frequencia": {
+        "r1": "(?<!\\w)(\\d+(?:[\\.,]\\d+)?)(?:\\s?)(hz)(?!\\w)"
+      },
+      "vias_condutoras": {
+        "r1_quantidade": "(?<!\\w)(\\d+)(?:\\s?)(condutor(?:es)?|par(?:es)?|fio(?:s)?)(?!\\w)"
+      },
+      "categoria_rede": {
+        "r1": "(?<!\\w)cat(?:egoria)?\\s?([0-9][a-zA-Z]?)(?!\\w)"
+      }
+    },
+    "hidraulico": {
+      "pressao": {
+        "r1": "(?<!\\w)(\\d+(?:[\\.,]\\d+)?)(?:\\s?)(bar|psi|pa|kpa|mpa)(?!\\w)"
+      },
+      "vazao": {
+        "r1": "(?<!\\w)(\\d+(?:[\\.,]\\d+)?)(?:\\s?)(l\\/min|l\\/h|m3\\/h|m³\\/h|m3\\/s|m³\\/s)(?!\\w)"
+      }
+    },
+    "mecanico": {
+      "torque": {
+        "r1": "(?<!\\w)(\\d+(?:[\\.,]\\d+)?)(?:\\s?)(nm)(?!\\w)"
+      },
+      "resistencia": {
+        "r1": "(?<!\\w)(\\d+(?:[\\.,]\\d+)?)(?:\\s?)(mpa)(?!\\w)"
+      },
+      "rpm": {
+        "r1": "(?<!\\w)(\\d+(?:[\\.,]\\d+)?)(?:\\s?)(rpm)(?!\\w)"
+      }
+    },
+    "termico": {
+      "temperatura": {
+        "r1": "(?<!\\w)(-?\\d+(?:[\\.,]\\d+)?)(?:\\s?)(°c|°f)(?!\\w)"
+      }
+    },
+    "material": {
+      "material_base": {
+        "r1": "(?<!\\w)(pedra|pvc|nylon|pl[aá]stico|vidro|gesso|m[aá]rmore|granito|ep[oó]xi|a[çc]o(?:\\s?inox)?|alum[ií]nio|cobre|lat[aã]o|ferro|metal|concreto|madeira|borracha|resina|cer[aâ]mica|porcelanato|reciclado|argila)(?!\\w)"
+      },
+      "resistencia_estrutural_aco": {
+        "r1_ca_aco": "(?<!\\w)ca\\s?[\\.-]?\\s?(25|50|60)(?!\\w)"
+      },
+      "isolacao_eletrica": {
+        "r1": "(?<!\\w)(hepr|lszh|xlpe|epr|bwf-b|pvc[/-]?[a-z0-9]?)(?!\\w)"
+      }
+    },
+    "cor": {
+      "cor_base": {
+        "r1": "(?<!\\w)(branco|branca|preto|preta|azul|amarelo|amarela|vermelho|vermelha|verde|cinza|grafite|marrom|bege|laranja|rosa|roxo|roxa|violeta|lilas|dourado|dourada|prata|prateado|prateada|cromado|cromada|transparente|incolor|natural)(?!\\w)",
+        "r2_composta": "(?<!\\w)(branco|branca|preto|preta|azul|amarelo|amarela|vermelho|vermelha|verde|cinza|grafite|marrom|bege|laranja|rosa|roxo|roxa|violeta|lilas|dourado|dourada|prata|prateado|prateada|cromado|cromada|transparente|incolor|natural)\\s*(?:\\/|e|com)\\s*(branco|branca|preto|preta|azul|amarelo|amarela|vermelho|vermelha|verde|cinza|grafite|marrom|bege|laranja|rosa|roxo|roxa|violeta|lilas|dourado|dourada|prata|prateado|prateada|cromado|cromada|transparente|incolor|natural)(?!\\w)"
+      }
+    },
+    "normativo": {
+      "ip": {
+        "r1": "(?<!\\w)ip\\s?(\\d{2})(?!\\w)"
+      },
+      "ca": {
+        "r1": "(?<!\\w)ca\\s?\\.?\\s?(\\d{3,6})(?!\\w)"
+      },
+      "nr": {
+        "r1": "(?<!\\w)nr\\s?-?\\s?(\\d{1,2})(?!\\w)"
+      },
+      "nbr": {
+        "r1": "(?<!\\w)nbr\\s?-?\\s?(\\d{3,6})(?!\\w)"
+      },
+      "iso": {
+        "r1": "(?<!\\w)iso\\s?-?\\s?(\\d{3,6})(?!\\w)"
+      }
+    },
+    "embalagem": {
+      "quantidade_embalagem": {
+        "r1": "(?<!\\w)(?:cx|caixa|pct|pacote|kit|fardo|rolo|saco)\\s*(?:c\\/|com)?\\s*(\\d+)(?!\\w)",
+        "r2": "(?<!\\w)(\\d+)\\s*(?:un|und|unid|unidade(?:s)?|pe[çc]a(?:s)?)(?!\\w)"
+      }
+    },
+    "modelo_classificacao": {
+      "classe": {
+        "r1": "(?<!\\w)classe\\s?([a-d])(?!\\w)"
+      }
+    },
+    "quimico": {
+      "concentracao": {
+        "r1": "(?<!\\w)(\\d+(?:[\\.,]\\d+)?)(?:\\s?)(%)(?!\\w)"
+      }
+    }
+  }
+}
